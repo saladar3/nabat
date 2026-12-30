@@ -1,0 +1,2049 @@
+{
+  "schema": "nabat-v3-pack-frame-table-v1",
+  "stage": {
+    "width": 1024,
+    "height": 640,
+    "world_anchor": {
+      "gate_id": "s",
+      "x": 500,
+      "y": 978,
+      "source": "1b_war.js:5"
+    }
+  },
+  "ground": {
+    "source": "referenced_art_correction_readonly",
+    "png": "atlases/png/bg_first_defense_ground.png",
+    "webp": "atlases/webp/bg_first_defense_ground.webp",
+    "width": 1024,
+    "height": 640,
+    "decoded_rgba_bytes": 2621440,
+    "decoded_rgba_mib": 2.5,
+    "png_bytes": 360244,
+    "webp_bytes": 20534,
+    "png_sha256": "84fdcd2090c079a1938dca2ebf37865f8d91fe150320e1b53bd2c7c0399adb86",
+    "webp_sha256": "5725e364298419095fcf5582b4d4aac1b6edf7a65c534f137ed62955a103477f",
+    "png_abs": "/Users/aleksandrmajkin/Game1/Nabat/Nabat-V3-ArtCorrection-Neon2-0136/atlases/png/bg_first_defense_ground.png",
+    "webp_abs": "/Users/aleksandrmajkin/Game1/Nabat/Nabat-V3-ArtCorrection-Neon2-0136/atlases/webp/bg_first_defense_ground.webp"
+  },
+  "characters": {
+    "defender_militia": {
+      "atlas": "atlas_defender_militia",
+      "png": "atlases/png/atlas_defender_militia.png",
+      "webp": "atlases/webp/atlas_defender_militia.webp",
+      "width": 768,
+      "height": 576,
+      "decoded_rgba_bytes": 1769472,
+      "decoded_rgba_mib": 1.6875,
+      "png_bytes": 277945,
+      "webp_bytes": 66864,
+      "png_sha256": "83867026ccd0a7bf7c4c73cda533f4ae15b457cd91d1b97d1d06c25e8d1ebe14",
+      "webp_sha256": "4784f70af4c36c89bf276d287551397843d0d01f8e2a35658f41b9a43bc6ea11",
+      "cell_w": 192,
+      "cell_h": 192,
+      "cols": 4,
+      "rows": 3,
+      "pivot": {
+        "ax": 92,
+        "by": 178
+      },
+      "animations": {
+        "walk": {
+          "frames": [
+            "walk_0",
+            "walk_1",
+            "walk_2",
+            "walk_3"
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "windup": {
+          "frames": [
+            "windup_0",
+            "windup_1"
+          ],
+          "fps": 6,
+          "loop": false
+        },
+        "strike": {
+          "frames": [
+            "strike_0",
+            "strike_1"
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "hit": {
+          "frames": [
+            "hit_0",
+            "hit_1"
+          ],
+          "fps": 9,
+          "loop": false
+        },
+        "defeat": {
+          "frames": [
+            "defeat_0",
+            "defeat_1"
+          ],
+          "fps": 5,
+          "loop": false
+        }
+      },
+      "frames": {
+        "walk_0": {
+          "x": 0,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "ax": 92,
+          "by": 178,
+          "opaque_px": 8981,
+          "tight_bbox": [
+            27,
+            31,
+            174,
+            178
+          ],
+          "contact_shadows": [
+            {
+              "kind": "ambient_bridge",
+              "dx": -4.0,
+              "dy": 1.0,
+              "rx": 42.0,
+              "ry": 6.5,
+              "alpha": 0.24
+            },
+            {
+              "kind": "foot_contact",
+              "dx": -31.5,
+              "dy": -3.5,
+              "rx": 18.3,
+              "ry": 5.8,
+              "alpha": 0.56
+            },
+            {
+              "kind": "foot_contact",
+              "dx": 20.0,
+              "dy": 0.5,
+              "rx": 22.6,
+              "ry": 7.2,
+              "alpha": 0.56
+            }
+          ]
+        },
+        "walk_1": {
+          "x": 192,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "ax": 92,
+          "by": 178,
+          "opaque_px": 8589,
+          "tight_bbox": [
+            25,
+            30,
+            182,
+            178
+          ],
+          "contact_shadows": [
+            {
+              "kind": "ambient_bridge",
+              "dx": -2.5,
+              "dy": 1.0,
+              "rx": 25.5,
+              "ry": 6.5,
+              "alpha": 0.24
+            },
+            {
+              "kind": "foot_contact",
+              "dx": -2.5,
+              "dy": 0.5,
+              "rx": 31.9,
+              "ry": 7.5,
+              "alpha": 0.56
+            }
+          ]
+        },
+        "walk_2": {
+          "x": 384,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "ax": 92,
+          "by": 178,
+          "opaque_px": 9292,
+          "tight_bbox": [
+            26,
+            32,
+            175,
+            178
+          ],
+          "contact_shadows": [
+            {
+              "kind": "ambient_bridge",
+              "dx": -2.5,
+              "dy": 1.0,
+              "rx": 50.5,
+              "ry": 6.5,
+              "alpha": 0.24
+            },
+            {
+              "kind": "foot_contact",
+              "dx": -40.5,
+              "dy": 0.5,
+              "rx": 15.8,
+              "ry": 5.0,
+              "alpha": 0.56
+            },
+            {
+              "kind": "foot_contact",
+              "dx": 29.0,
+              "dy": -0.5,
+              "rx": 23.8,
+              "ry": 7.5,
+              "alpha": 0.56
+            }
+          ]
+        },
+        "walk_3": {
+          "x": 576,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "ax": 92,
+          "by": 178,
+          "opaque_px": 8531,
+          "tight_bbox": [
+            29,
+            29,
+            185,
+            178
+          ],
+          "contact_shadows": [
+            {
+              "kind": "ambient_bridge",
+              "dx": -2.0,
+              "dy": 1.0,
+              "rx": 23.0,
+              "ry": 6.5,
+              "alpha": 0.24
+            },
+            {
+              "kind": "foot_contact",
+              "dx": -2.0,
+              "dy": 0.5,
+              "rx": 28.8,
+              "ry": 7.5,
+              "alpha": 0.56
+            }
+          ]
+        },
+        "windup_0": {
+          "x": 0,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "ax": 92,
+          "by": 178,
+          "opaque_px": 9623,
+          "tight_bbox": [
+            21,
+            33,
+            180,
+            178
+          ],
+          "contact_shadows": [
+            {
+              "kind": "ambient_bridge",
+              "dx": -4.0,
+              "dy": 1.0,
+              "rx": 49.0,
+              "ry": 6.5,
+              "alpha": 0.24
+            },
+            {
+              "kind": "foot_contact",
+              "dx": -40.0,
+              "dy": 0.5,
+              "rx": 16.4,
+              "ry": 5.2,
+              "alpha": 0.56
+            },
+            {
+              "kind": "foot_contact",
+              "dx": 28.5,
+              "dy": -4.5,
+              "rx": 20.7,
+              "ry": 6.6,
+              "alpha": 0.56
+            }
+          ]
+        },
+        "windup_1": {
+          "x": 192,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "ax": 92,
+          "by": 178,
+          "opaque_px": 9862,
+          "tight_bbox": [
+            4,
+            33,
+            168,
+            178
+          ],
+          "contact_shadows": [
+            {
+              "kind": "ambient_bridge",
+              "dx": -6.0,
+              "dy": 1.0,
+              "rx": 56.0,
+              "ry": 6.5,
+              "alpha": 0.24
+            },
+            {
+              "kind": "foot_contact",
+              "dx": -47.0,
+              "dy": 0.5,
+              "rx": 18.9,
+              "ry": 6.0,
+              "alpha": 0.56
+            },
+            {
+              "kind": "foot_contact",
+              "dx": 34.0,
+              "dy": -6.5,
+              "rx": 20.1,
+              "ry": 6.4,
+              "alpha": 0.56
+            }
+          ]
+        },
+        "strike_0": {
+          "x": 384,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "ax": 92,
+          "by": 178,
+          "opaque_px": 9945,
+          "tight_bbox": [
+            16,
+            32,
+            187,
+            178
+          ],
+          "contact_shadows": [
+            {
+              "kind": "ambient_bridge",
+              "dx": 51.0,
+              "dy": 1.0,
+              "rx": 18.0,
+              "ry": 6.5,
+              "alpha": 0.24
+            },
+            {
+              "kind": "foot_contact",
+              "dx": 51.0,
+              "dy": 0.5,
+              "rx": 21.4,
+              "ry": 6.8,
+              "alpha": 0.56
+            }
+          ]
+        },
+        "strike_1": {
+          "x": 576,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "ax": 92,
+          "by": 178,
+          "opaque_px": 9524,
+          "tight_bbox": [
+            32,
+            37,
+            187,
+            178
+          ],
+          "contact_shadows": [
+            {
+              "kind": "ambient_bridge",
+              "dx": 4.0,
+              "dy": 1.0,
+              "rx": 50.0,
+              "ry": 6.5,
+              "alpha": 0.24
+            },
+            {
+              "kind": "foot_contact",
+              "dx": -33.5,
+              "dy": -5.5,
+              "rx": 15.8,
+              "ry": 5.0,
+              "alpha": 0.56
+            },
+            {
+              "kind": "foot_contact",
+              "dx": 37.5,
+              "dy": 0.5,
+              "rx": 20.7,
+              "ry": 6.6,
+              "alpha": 0.56
+            }
+          ]
+        },
+        "hit_0": {
+          "x": 0,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "ax": 92,
+          "by": 178,
+          "opaque_px": 9427,
+          "tight_bbox": [
+            15,
+            21,
+            159,
+            178
+          ],
+          "contact_shadows": [
+            {
+              "kind": "ambient_bridge",
+              "dx": -44.5,
+              "dy": 1.0,
+              "rx": 18.0,
+              "ry": 6.5,
+              "alpha": 0.24
+            },
+            {
+              "kind": "foot_contact",
+              "dx": -44.5,
+              "dy": 0.5,
+              "rx": 14.5,
+              "ry": 4.7,
+              "alpha": 0.56
+            }
+          ]
+        },
+        "hit_1": {
+          "x": 192,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "ax": 92,
+          "by": 178,
+          "opaque_px": 9520,
+          "tight_bbox": [
+            19,
+            32,
+            177,
+            178
+          ],
+          "contact_shadows": [
+            {
+              "kind": "ambient_bridge",
+              "dx": -5.0,
+              "dy": 1.0,
+              "rx": 49.0,
+              "ry": 6.5,
+              "alpha": 0.24
+            },
+            {
+              "kind": "foot_contact",
+              "dx": -41.5,
+              "dy": 0.5,
+              "rx": 15.8,
+              "ry": 5.0,
+              "alpha": 0.56
+            },
+            {
+              "kind": "foot_contact",
+              "dx": 27.5,
+              "dy": -8.5,
+              "rx": 20.7,
+              "ry": 6.6,
+              "alpha": 0.56
+            }
+          ]
+        },
+        "defeat_0": {
+          "x": 384,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "ax": 92,
+          "by": 178,
+          "opaque_px": 6542,
+          "tight_bbox": [
+            35,
+            67,
+            140,
+            178
+          ],
+          "contact_shadows": [
+            {
+              "kind": "ambient_bridge",
+              "dx": -13.0,
+              "dy": 1.0,
+              "rx": 47.0,
+              "ry": 6.5,
+              "alpha": 0.24
+            },
+            {
+              "kind": "foot_contact",
+              "dx": -49.5,
+              "dy": -2.5,
+              "rx": 13.3,
+              "ry": 4.3,
+              "alpha": 0.56
+            },
+            {
+              "kind": "foot_contact",
+              "dx": 9.5,
+              "dy": 0.5,
+              "rx": 30.7,
+              "ry": 7.5,
+              "alpha": 0.56
+            }
+          ]
+        },
+        "defeat_1": {
+          "x": 576,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "ax": 92,
+          "by": 178,
+          "opaque_px": 6938,
+          "tight_bbox": [
+            15,
+            94,
+            179,
+            178
+          ],
+          "contact_shadows": [
+            {
+              "kind": "fallen_body",
+              "dx": 9.5,
+              "dy": 1.0,
+              "rx": 80.6,
+              "ry": 11.9,
+              "alpha": 0.52
+            }
+          ]
+        }
+      },
+      "source": "referenced_art_correction_readonly",
+      "png_abs": "/Users/aleksandrmajkin/Game1/Nabat/Nabat-V3-ArtCorrection-Neon2-0136/atlases/png/atlas_defender_militia.png",
+      "webp_abs": "/Users/aleksandrmajkin/Game1/Nabat/Nabat-V3-ArtCorrection-Neon2-0136/atlases/webp/atlas_defender_militia.webp"
+    },
+    "enemy_wolf": {
+      "atlas": "atlas_enemy_wolf",
+      "png": "atlases/png/atlas_enemy_wolf.png",
+      "webp": "atlases/webp/atlas_enemy_wolf.webp",
+      "width": 768,
+      "height": 384,
+      "decoded_rgba_bytes": 1179648,
+      "decoded_rgba_mib": 1.125,
+      "png_bytes": 230198,
+      "webp_bytes": 52568,
+      "png_sha256": "46919783d28903e7943f5e929c1ae972c1b9b49e7b861929baf4c68dc0447c73",
+      "webp_sha256": "af39b4bda980f93f0675390d06d45792075d08d17cd9444721dbcbabd55328ee",
+      "cell_w": 192,
+      "cell_h": 128,
+      "cols": 4,
+      "rows": 3,
+      "pivot": {
+        "ax": 96,
+        "by": 116
+      },
+      "animations": {
+        "walk": {
+          "frames": [
+            "walk_0",
+            "walk_1",
+            "walk_2",
+            "walk_3"
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "windup": {
+          "frames": [
+            "windup_0",
+            "windup_1"
+          ],
+          "fps": 6,
+          "loop": false
+        },
+        "strike": {
+          "frames": [
+            "strike_0",
+            "strike_1"
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "hit": {
+          "frames": [
+            "hit_0",
+            "hit_1"
+          ],
+          "fps": 9,
+          "loop": false
+        },
+        "defeat": {
+          "frames": [
+            "defeat_0",
+            "defeat_1"
+          ],
+          "fps": 5,
+          "loop": false
+        }
+      },
+      "frames": {
+        "walk_0": {
+          "x": 0,
+          "y": 0,
+          "w": 192,
+          "h": 128,
+          "ax": 96,
+          "by": 116,
+          "opaque_px": 8145,
+          "tight_bbox": [
+            12,
+            30,
+            163,
+            116
+          ],
+          "contact_shadows": [
+            {
+              "kind": "ambient_bridge",
+              "dx": -6.0,
+              "dy": 1.0,
+              "rx": 66.0,
+              "ry": 8.5,
+              "alpha": 0.24
+            },
+            {
+              "kind": "foot_contact",
+              "dx": -61.5,
+              "dy": -3.5,
+              "rx": 13.3,
+              "ry": 4.3,
+              "alpha": 0.56
+            },
+            {
+              "kind": "foot_contact",
+              "dx": 0.0,
+              "dy": 0.5,
+              "rx": 32.5,
+              "ry": 7.5,
+              "alpha": 0.56
+            },
+            {
+              "kind": "foot_contact",
+              "dx": 50.0,
+              "dy": -1.5,
+              "rx": 12.7,
+              "ry": 4.2,
+              "alpha": 0.56
+            }
+          ]
+        },
+        "walk_1": {
+          "x": 192,
+          "y": 0,
+          "w": 192,
+          "h": 128,
+          "ax": 96,
+          "by": 116,
+          "opaque_px": 7949,
+          "tight_bbox": [
+            4,
+            30,
+            164,
+            116
+          ],
+          "contact_shadows": [
+            {
+              "kind": "ambient_bridge",
+              "dx": -9.5,
+              "dy": 1.0,
+              "rx": 55.5,
+              "ry": 8.5,
+              "alpha": 0.24
+            },
+            {
+              "kind": "foot_contact",
+              "dx": -55.5,
+              "dy": -3.5,
+              "rx": 12.1,
+              "ry": 4.2,
+              "alpha": 0.56
+            },
+            {
+              "kind": "foot_contact",
+              "dx": 10.0,
+              "dy": 0.5,
+              "rx": 44.9,
+              "ry": 7.5,
+              "alpha": 0.56
+            }
+          ]
+        },
+        "walk_2": {
+          "x": 384,
+          "y": 0,
+          "w": 192,
+          "h": 128,
+          "ax": 96,
+          "by": 116,
+          "opaque_px": 8024,
+          "tight_bbox": [
+            8,
+            30,
+            160,
+            116
+          ],
+          "contact_shadows": [
+            {
+              "kind": "ambient_bridge",
+              "dx": -12.0,
+              "dy": 1.0,
+              "rx": 63.0,
+              "ry": 8.5,
+              "alpha": 0.24
+            },
+            {
+              "kind": "foot_contact",
+              "dx": -64.5,
+              "dy": -3.5,
+              "rx": 13.3,
+              "ry": 4.3,
+              "alpha": 0.56
+            },
+            {
+              "kind": "foot_contact",
+              "dx": -3.0,
+              "dy": -2.5,
+              "rx": 30.0,
+              "ry": 7.5,
+              "alpha": 0.56
+            },
+            {
+              "kind": "foot_contact",
+              "dx": 38.0,
+              "dy": 0.5,
+              "rx": 16.4,
+              "ry": 5.2,
+              "alpha": 0.56
+            }
+          ]
+        },
+        "walk_3": {
+          "x": 576,
+          "y": 0,
+          "w": 192,
+          "h": 128,
+          "ax": 96,
+          "by": 116,
+          "opaque_px": 7897,
+          "tight_bbox": [
+            16,
+            27,
+            168,
+            116
+          ],
+          "contact_shadows": [
+            {
+              "kind": "ambient_bridge",
+              "dx": -5.5,
+              "dy": 1.0,
+              "rx": 53.5,
+              "ry": 8.5,
+              "alpha": 0.24
+            },
+            {
+              "kind": "foot_contact",
+              "dx": -48.0,
+              "dy": -3.5,
+              "rx": 13.9,
+              "ry": 4.5,
+              "alpha": 0.56
+            },
+            {
+              "kind": "foot_contact",
+              "dx": 3.5,
+              "dy": 0.5,
+              "rx": 28.2,
+              "ry": 7.5,
+              "alpha": 0.56
+            },
+            {
+              "kind": "foot_contact",
+              "dx": 39.0,
+              "dy": -2.5,
+              "rx": 11.4,
+              "ry": 4.2,
+              "alpha": 0.56
+            }
+          ]
+        },
+        "windup_0": {
+          "x": 0,
+          "y": 128,
+          "w": 192,
+          "h": 128,
+          "ax": 96,
+          "by": 116,
+          "opaque_px": 7686,
+          "tight_bbox": [
+            4,
+            38,
+            155,
+            116
+          ],
+          "contact_shadows": [
+            {
+              "kind": "ambient_bridge",
+              "dx": -12.0,
+              "dy": 1.0,
+              "rx": 67.0,
+              "ry": 8.5,
+              "alpha": 0.24
+            },
+            {
+              "kind": "foot_contact",
+              "dx": -68.0,
+              "dy": -3.5,
+              "rx": 13.9,
+              "ry": 4.5,
+              "alpha": 0.56
+            },
+            {
+              "kind": "foot_contact",
+              "dx": -24.5,
+              "dy": -6.5,
+              "rx": 12.1,
+              "ry": 4.2,
+              "alpha": 0.56
+            },
+            {
+              "kind": "foot_contact",
+              "dx": 7.0,
+              "dy": 0.5,
+              "rx": 17.6,
+              "ry": 5.6,
+              "alpha": 0.56
+            },
+            {
+              "kind": "foot_contact",
+              "dx": 42.0,
+              "dy": -3.5,
+              "rx": 16.4,
+              "ry": 5.2,
+              "alpha": 0.56
+            }
+          ]
+        },
+        "windup_1": {
+          "x": 192,
+          "y": 128,
+          "w": 192,
+          "h": 128,
+          "ax": 96,
+          "by": 116,
+          "opaque_px": 7633,
+          "tight_bbox": [
+            7,
+            24,
+            155,
+            116
+          ],
+          "contact_shadows": [
+            {
+              "kind": "ambient_bridge",
+              "dx": -20.0,
+              "dy": 1.0,
+              "rx": 67.0,
+              "ry": 8.5,
+              "alpha": 0.24
+            },
+            {
+              "kind": "foot_contact",
+              "dx": -79.0,
+              "dy": -9.5,
+              "rx": 10.5,
+              "ry": 4.2,
+              "alpha": 0.56
+            },
+            {
+              "kind": "foot_contact",
+              "dx": -29.0,
+              "dy": -9.5,
+              "rx": 11.4,
+              "ry": 4.2,
+              "alpha": 0.56
+            },
+            {
+              "kind": "foot_contact",
+              "dx": -0.5,
+              "dy": 0.5,
+              "rx": 17.0,
+              "ry": 5.4,
+              "alpha": 0.56
+            },
+            {
+              "kind": "foot_contact",
+              "dx": 32.0,
+              "dy": -1.5,
+              "rx": 18.9,
+              "ry": 6.0,
+              "alpha": 0.56
+            }
+          ]
+        },
+        "strike_0": {
+          "x": 384,
+          "y": 128,
+          "w": 192,
+          "h": 128,
+          "ax": 96,
+          "by": 116,
+          "opaque_px": 9385,
+          "tight_bbox": [
+            4,
+            19,
+            186,
+            109
+          ],
+          "contact_shadows": [
+            {
+              "kind": "airborne_proj",
+              "dx": -6.5,
+              "dy": 1.0,
+              "rx": 69.2,
+              "ry": 8.0,
+              "alpha": 0.3
+            }
+          ]
+        },
+        "strike_1": {
+          "x": 576,
+          "y": 128,
+          "w": 192,
+          "h": 128,
+          "ax": 96,
+          "by": 116,
+          "opaque_px": 8033,
+          "tight_bbox": [
+            4,
+            32,
+            165,
+            116
+          ],
+          "contact_shadows": [
+            {
+              "kind": "ambient_bridge",
+              "dx": 36.5,
+              "dy": 1.0,
+              "rx": 31.5,
+              "ry": 8.5,
+              "alpha": 0.24
+            },
+            {
+              "kind": "foot_contact",
+              "dx": 19.0,
+              "dy": -0.5,
+              "rx": 17.6,
+              "ry": 5.6,
+              "alpha": 0.56
+            },
+            {
+              "kind": "foot_contact",
+              "dx": 52.5,
+              "dy": 0.5,
+              "rx": 19.5,
+              "ry": 6.2,
+              "alpha": 0.56
+            }
+          ]
+        },
+        "hit_0": {
+          "x": 0,
+          "y": 256,
+          "w": 192,
+          "h": 128,
+          "ax": 96,
+          "by": 116,
+          "opaque_px": 7473,
+          "tight_bbox": [
+            4,
+            23,
+            141,
+            116
+          ],
+          "contact_shadows": [
+            {
+              "kind": "ambient_bridge",
+              "dx": -69.5,
+              "dy": 1.0,
+              "rx": 18.0,
+              "ry": 8.5,
+              "alpha": 0.24
+            },
+            {
+              "kind": "foot_contact",
+              "dx": -69.5,
+              "dy": 0.5,
+              "rx": 13.3,
+              "ry": 4.3,
+              "alpha": 0.56
+            }
+          ]
+        },
+        "hit_1": {
+          "x": 192,
+          "y": 256,
+          "w": 192,
+          "h": 128,
+          "ax": 96,
+          "by": 116,
+          "opaque_px": 7544,
+          "tight_bbox": [
+            4,
+            35,
+            151,
+            116
+          ],
+          "contact_shadows": [
+            {
+              "kind": "ambient_bridge",
+              "dx": -30.5,
+              "dy": 1.0,
+              "rx": 49.5,
+              "ry": 8.5,
+              "alpha": 0.24
+            },
+            {
+              "kind": "foot_contact",
+              "dx": -69.0,
+              "dy": 0.5,
+              "rx": 13.9,
+              "ry": 4.5,
+              "alpha": 0.56
+            },
+            {
+              "kind": "foot_contact",
+              "dx": -27.0,
+              "dy": -6.5,
+              "rx": 12.7,
+              "ry": 4.2,
+              "alpha": 0.56
+            },
+            {
+              "kind": "foot_contact",
+              "dx": 6.0,
+              "dy": -3.5,
+              "rx": 16.4,
+              "ry": 5.2,
+              "alpha": 0.56
+            }
+          ]
+        },
+        "defeat_0": {
+          "x": 384,
+          "y": 256,
+          "w": 192,
+          "h": 128,
+          "ax": 96,
+          "by": 116,
+          "opaque_px": 6086,
+          "tight_bbox": [
+            22,
+            29,
+            164,
+            116
+          ],
+          "contact_shadows": [
+            {
+              "kind": "ambient_bridge",
+              "dx": 34.5,
+              "dy": 1.0,
+              "rx": 18.0,
+              "ry": 8.5,
+              "alpha": 0.24
+            },
+            {
+              "kind": "foot_contact",
+              "dx": 34.5,
+              "dy": 0.5,
+              "rx": 14.5,
+              "ry": 4.7,
+              "alpha": 0.56
+            }
+          ]
+        },
+        "defeat_1": {
+          "x": 576,
+          "y": 256,
+          "w": 192,
+          "h": 128,
+          "ax": 96,
+          "by": 116,
+          "opaque_px": 4238,
+          "tight_bbox": [
+            18,
+            72,
+            175,
+            116
+          ],
+          "contact_shadows": [
+            {
+              "kind": "fallen_body",
+              "dx": 13.0,
+              "dy": 1.0,
+              "rx": 65.5,
+              "ry": 7.5,
+              "alpha": 0.52
+            }
+          ]
+        }
+      },
+      "source": "referenced_art_correction_readonly",
+      "png_abs": "/Users/aleksandrmajkin/Game1/Nabat/Nabat-V3-ArtCorrection-Neon2-0136/atlases/png/atlas_enemy_wolf.png",
+      "webp_abs": "/Users/aleksandrmajkin/Game1/Nabat/Nabat-V3-ArtCorrection-Neon2-0136/atlases/webp/atlas_enemy_wolf.webp"
+    },
+    "enemy_goblin": {
+      "atlas": "atlas_enemy_goblin",
+      "png": "atlases/png/atlas_enemy_goblin.png",
+      "webp": "atlases/webp/atlas_enemy_goblin.webp",
+      "width": 640,
+      "height": 480,
+      "decoded_rgba_bytes": 1228800,
+      "decoded_rgba_mib": 1.1719,
+      "png_bytes": 235693,
+      "webp_bytes": 67362,
+      "png_sha256": "b255d0e931cae9c105ea4469255c776f423b013013eb72ef13fda85dc3206d99",
+      "webp_sha256": "54ec9cebd7c993aa3b5ec83444f289ebbb1994698e948cd8797eb990c2cc25dc",
+      "cell_w": 160,
+      "cell_h": 160,
+      "cols": 4,
+      "rows": 3,
+      "pivot": {
+        "ax": 78,
+        "by": 148
+      },
+      "animations": {
+        "walk": {
+          "frames": [
+            "walk_0",
+            "walk_1",
+            "walk_2",
+            "walk_3"
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "windup": {
+          "frames": [
+            "windup_0",
+            "windup_1"
+          ],
+          "fps": 6,
+          "loop": false
+        },
+        "strike": {
+          "frames": [
+            "strike_0",
+            "strike_1"
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "hit": {
+          "frames": [
+            "hit_0",
+            "hit_1"
+          ],
+          "fps": 9,
+          "loop": false
+        },
+        "defeat": {
+          "frames": [
+            "defeat_0",
+            "defeat_1"
+          ],
+          "fps": 5,
+          "loop": false
+        }
+      },
+      "frames": {
+        "walk_0": {
+          "x": 0,
+          "y": 0,
+          "w": 160,
+          "h": 160,
+          "ax": 78,
+          "by": 148,
+          "opaque_px": 7084,
+          "tight_bbox": [
+            26,
+            33,
+            135,
+            148
+          ],
+          "contact_shadows": [
+            {
+              "kind": "ambient_bridge",
+              "dx": 1.5,
+              "dy": 1.0,
+              "rx": 42.5,
+              "ry": 6.5,
+              "alpha": 0.24
+            },
+            {
+              "kind": "foot_contact",
+              "dx": -28.5,
+              "dy": 0.5,
+              "rx": 15.8,
+              "ry": 5.0,
+              "alpha": 0.56
+            },
+            {
+              "kind": "foot_contact",
+              "dx": 27.0,
+              "dy": -1.5,
+              "rx": 21.4,
+              "ry": 6.8,
+              "alpha": 0.56
+            }
+          ]
+        },
+        "walk_1": {
+          "x": 160,
+          "y": 0,
+          "w": 160,
+          "h": 160,
+          "ax": 78,
+          "by": 148,
+          "opaque_px": 6838,
+          "tight_bbox": [
+            28,
+            43,
+            133,
+            148
+          ],
+          "contact_shadows": [
+            {
+              "kind": "ambient_bridge",
+              "dx": 0.0,
+              "dy": 1.0,
+              "rx": 44.0,
+              "ry": 6.5,
+              "alpha": 0.24
+            },
+            {
+              "kind": "foot_contact",
+              "dx": -31.0,
+              "dy": 0.5,
+              "rx": 16.4,
+              "ry": 5.2,
+              "alpha": 0.56
+            },
+            {
+              "kind": "foot_contact",
+              "dx": 27.0,
+              "dy": -0.5,
+              "rx": 21.4,
+              "ry": 6.8,
+              "alpha": 0.56
+            }
+          ]
+        },
+        "walk_2": {
+          "x": 320,
+          "y": 0,
+          "w": 160,
+          "h": 160,
+          "ax": 78,
+          "by": 148,
+          "opaque_px": 6993,
+          "tight_bbox": [
+            14,
+            31,
+            123,
+            148
+          ],
+          "contact_shadows": [
+            {
+              "kind": "ambient_bridge",
+              "dx": -7.0,
+              "dy": 1.0,
+              "rx": 45.0,
+              "ry": 6.5,
+              "alpha": 0.24
+            },
+            {
+              "kind": "foot_contact",
+              "dx": -40.5,
+              "dy": -1.5,
+              "rx": 14.5,
+              "ry": 4.7,
+              "alpha": 0.56
+            },
+            {
+              "kind": "foot_contact",
+              "dx": 20.5,
+              "dy": 0.5,
+              "rx": 22.0,
+              "ry": 7.0,
+              "alpha": 0.56
+            }
+          ]
+        },
+        "walk_3": {
+          "x": 480,
+          "y": 0,
+          "w": 160,
+          "h": 160,
+          "ax": 78,
+          "by": 148,
+          "opaque_px": 6903,
+          "tight_bbox": [
+            30,
+            34,
+            139,
+            148
+          ],
+          "contact_shadows": [
+            {
+              "kind": "ambient_bridge",
+              "dx": 2.5,
+              "dy": 1.0,
+              "rx": 38.5,
+              "ry": 6.5,
+              "alpha": 0.24
+            },
+            {
+              "kind": "foot_contact",
+              "dx": -23.5,
+              "dy": -0.5,
+              "rx": 15.8,
+              "ry": 5.0,
+              "alpha": 0.56
+            },
+            {
+              "kind": "foot_contact",
+              "dx": 25.5,
+              "dy": 0.5,
+              "rx": 19.5,
+              "ry": 6.2,
+              "alpha": 0.56
+            }
+          ]
+        },
+        "windup_0": {
+          "x": 0,
+          "y": 160,
+          "w": 160,
+          "h": 160,
+          "ax": 78,
+          "by": 148,
+          "opaque_px": 7206,
+          "tight_bbox": [
+            4,
+            32,
+            131,
+            148
+          ],
+          "contact_shadows": [
+            {
+              "kind": "ambient_bridge",
+              "dx": 0.5,
+              "dy": 1.0,
+              "rx": 47.5,
+              "ry": 6.5,
+              "alpha": 0.24
+            },
+            {
+              "kind": "foot_contact",
+              "dx": -33.5,
+              "dy": 0.5,
+              "rx": 17.0,
+              "ry": 5.4,
+              "alpha": 0.56
+            },
+            {
+              "kind": "foot_contact",
+              "dx": 31.5,
+              "dy": -4.5,
+              "rx": 20.7,
+              "ry": 6.6,
+              "alpha": 0.56
+            }
+          ]
+        },
+        "windup_1": {
+          "x": 160,
+          "y": 160,
+          "w": 160,
+          "h": 160,
+          "ax": 78,
+          "by": 148,
+          "opaque_px": 7780,
+          "tight_bbox": [
+            9,
+            10,
+            125,
+            148
+          ],
+          "contact_shadows": [
+            {
+              "kind": "ambient_bridge",
+              "dx": -4.0,
+              "dy": 1.0,
+              "rx": 46.0,
+              "ry": 6.5,
+              "alpha": 0.24
+            },
+            {
+              "kind": "foot_contact",
+              "dx": -37.0,
+              "dy": 0.5,
+              "rx": 16.4,
+              "ry": 5.2,
+              "alpha": 0.56
+            },
+            {
+              "kind": "foot_contact",
+              "dx": 25.0,
+              "dy": -9.5,
+              "rx": 21.4,
+              "ry": 6.8,
+              "alpha": 0.56
+            }
+          ]
+        },
+        "strike_0": {
+          "x": 320,
+          "y": 160,
+          "w": 160,
+          "h": 160,
+          "ax": 78,
+          "by": 148,
+          "opaque_px": 8665,
+          "tight_bbox": [
+            38,
+            19,
+            152,
+            148
+          ],
+          "contact_shadows": [
+            {
+              "kind": "ambient_bridge",
+              "dx": 45.0,
+              "dy": 1.0,
+              "rx": 20.0,
+              "ry": 6.5,
+              "alpha": 0.24
+            },
+            {
+              "kind": "foot_contact",
+              "dx": 45.0,
+              "dy": 0.5,
+              "rx": 25.1,
+              "ry": 7.5,
+              "alpha": 0.56
+            }
+          ]
+        },
+        "strike_1": {
+          "x": 480,
+          "y": 160,
+          "w": 160,
+          "h": 160,
+          "ax": 78,
+          "by": 148,
+          "opaque_px": 6698,
+          "tight_bbox": [
+            40,
+            46,
+            146,
+            148
+          ],
+          "contact_shadows": [
+            {
+              "kind": "ambient_bridge",
+              "dx": 9.5,
+              "dy": 1.0,
+              "rx": 41.5,
+              "ry": 6.5,
+              "alpha": 0.24
+            },
+            {
+              "kind": "foot_contact",
+              "dx": -21.5,
+              "dy": -8.5,
+              "rx": 13.3,
+              "ry": 4.3,
+              "alpha": 0.56
+            },
+            {
+              "kind": "foot_contact",
+              "dx": 34.0,
+              "dy": 0.5,
+              "rx": 21.4,
+              "ry": 6.8,
+              "alpha": 0.56
+            }
+          ]
+        },
+        "hit_0": {
+          "x": 0,
+          "y": 320,
+          "w": 160,
+          "h": 160,
+          "ax": 78,
+          "by": 148,
+          "opaque_px": 6748,
+          "tight_bbox": [
+            4,
+            19,
+            113,
+            148
+          ],
+          "contact_shadows": [
+            {
+              "kind": "ambient_bridge",
+              "dx": -35.5,
+              "dy": 1.0,
+              "rx": 18.0,
+              "ry": 6.5,
+              "alpha": 0.24
+            },
+            {
+              "kind": "foot_contact",
+              "dx": -35.5,
+              "dy": 0.5,
+              "rx": 15.8,
+              "ry": 5.0,
+              "alpha": 0.56
+            }
+          ]
+        },
+        "hit_1": {
+          "x": 160,
+          "y": 320,
+          "w": 160,
+          "h": 160,
+          "ax": 78,
+          "by": 148,
+          "opaque_px": 7079,
+          "tight_bbox": [
+            4,
+            32,
+            130,
+            148
+          ],
+          "contact_shadows": [
+            {
+              "kind": "ambient_bridge",
+              "dx": 0.0,
+              "dy": 1.0,
+              "rx": 47.0,
+              "ry": 6.5,
+              "alpha": 0.24
+            },
+            {
+              "kind": "foot_contact",
+              "dx": -33.5,
+              "dy": 0.5,
+              "rx": 17.0,
+              "ry": 5.4,
+              "alpha": 0.56
+            },
+            {
+              "kind": "foot_contact",
+              "dx": 31.0,
+              "dy": -7.5,
+              "rx": 20.1,
+              "ry": 6.4,
+              "alpha": 0.56
+            }
+          ]
+        },
+        "defeat_0": {
+          "x": 320,
+          "y": 320,
+          "w": 160,
+          "h": 160,
+          "ax": 78,
+          "by": 148,
+          "opaque_px": 5588,
+          "tight_bbox": [
+            4,
+            49,
+            144,
+            148
+          ],
+          "contact_shadows": [
+            {
+              "kind": "ambient_bridge",
+              "dx": 13.0,
+              "dy": 1.0,
+              "rx": 18.0,
+              "ry": 6.5,
+              "alpha": 0.24
+            },
+            {
+              "kind": "foot_contact",
+              "dx": 13.0,
+              "dy": 0.5,
+              "rx": 12.7,
+              "ry": 4.2,
+              "alpha": 0.56
+            }
+          ]
+        },
+        "defeat_1": {
+          "x": 480,
+          "y": 320,
+          "w": 160,
+          "h": 160,
+          "ax": 78,
+          "by": 148,
+          "opaque_px": 5055,
+          "tight_bbox": [
+            12,
+            89,
+            151,
+            148
+          ],
+          "contact_shadows": [
+            {
+              "kind": "fallen_body",
+              "dx": 3.0,
+              "dy": 1.0,
+              "rx": 71.8,
+              "ry": 8.4,
+              "alpha": 0.52
+            }
+          ]
+        }
+      },
+      "source": "referenced_art_correction_readonly",
+      "png_abs": "/Users/aleksandrmajkin/Game1/Nabat/Nabat-V3-ArtCorrection-Neon2-0136/atlases/png/atlas_enemy_goblin.png",
+      "webp_abs": "/Users/aleksandrmajkin/Game1/Nabat/Nabat-V3-ArtCorrection-Neon2-0136/atlases/webp/atlas_enemy_goblin.webp"
+    }
+  },
+  "structures": {
+    "source": "local_repacked_delta_v3_pack",
+    "png": "atlases/png/atlas_defense_structures.png",
+    "webp": "atlases/webp/atlas_defense_structures.webp",
+    "width": 1024,
+    "height": 640,
+    "decoded_rgba_bytes": 2621440,
+    "decoded_rgba_mib": 2.5,
+    "png_bytes": 233489,
+    "webp_bytes": 65892,
+    "png_sha256": "d3dc4187299fb0242ea3bb8fdb42c0049b3cb442b94d101780ec69e97615e414",
+    "webp_sha256": "53b5c872f30a9e3648c3417aaba1a4cb097ca9c230d06d1ea3ff7e4bf4a6f4dc",
+    "frames": {
+      "palisade_intact": {
+        "x": 4,
+        "y": 4,
+        "w": 240,
+        "h": 144,
+        "ax": 120,
+        "by": 132,
+        "anchors": {}
+      },
+      "palisade_damaged": {
+        "x": 248,
+        "y": 4,
+        "w": 240,
+        "h": 144,
+        "ax": 120,
+        "by": 132,
+        "anchors": {}
+      },
+      "gate_intact_shut": {
+        "x": 4,
+        "y": 152,
+        "w": 256,
+        "h": 212,
+        "ax": 128,
+        "by": 198,
+        "anchors": {
+          "torch_l": [
+            68,
+            108
+          ],
+          "torch_r": [
+            188,
+            108
+          ]
+        }
+      },
+      "gate_damaged": {
+        "x": 264,
+        "y": 152,
+        "w": 256,
+        "h": 212,
+        "ax": 128,
+        "by": 198,
+        "anchors": {
+          "torch_l": [
+            68,
+            108
+          ],
+          "torch_r": [
+            188,
+            108
+          ],
+          "fire": [
+            104,
+            146
+          ]
+        }
+      },
+      "watchtower": {
+        "x": 522,
+        "y": 4,
+        "w": 176,
+        "h": 268,
+        "ax": 88,
+        "by": 256,
+        "anchors": {
+          "beacon": [
+            148,
+            96
+          ],
+          "arrow_src": [
+            88,
+            94
+          ]
+        }
+      },
+      "bell_belfry": {
+        "x": 700,
+        "y": 4,
+        "w": 160,
+        "h": 268,
+        "ax": 80,
+        "by": 256,
+        "anchors": {
+          "bell_center": [
+            80,
+            102
+          ]
+        }
+      },
+      "taiga_pine_tall": {
+        "x": 862,
+        "y": 4,
+        "w": 160,
+        "h": 236,
+        "ax": 80,
+        "by": 224,
+        "anchors": {}
+      },
+      "town_house": {
+        "x": 526,
+        "y": 276,
+        "w": 208,
+        "h": 196,
+        "ax": 104,
+        "by": 184,
+        "anchors": {
+          "chimney": [
+            156,
+            24
+          ]
+        }
+      },
+      "taiga_pine_cluster": {
+        "x": 740,
+        "y": 276,
+        "w": 176,
+        "h": 176,
+        "ax": 88,
+        "by": 166,
+        "anchors": {}
+      },
+      "ground_scar_rubble": {
+        "x": 4,
+        "y": 372,
+        "w": 192,
+        "h": 100,
+        "ax": 96,
+        "by": 52,
+        "anchors": {}
+      },
+      "aftermath_loot_debris": {
+        "x": 204,
+        "y": 376,
+        "w": 144,
+        "h": 100,
+        "ax": 72,
+        "by": 62,
+        "anchors": {}
+      },
+      "boulder_cluster": {
+        "x": 356,
+        "y": 382,
+        "w": 112,
+        "h": 84,
+        "ax": 56,
+        "by": 66,
+        "anchors": {}
+      },
+      "repair_scaffold": {
+        "x": 4,
+        "y": 480,
+        "w": 128,
+        "h": 116,
+        "ax": 64,
+        "by": 102,
+        "anchors": {}
+      }
+    }
+  },
+  "vfx": {
+    "source": "referenced_original_v3_readonly_unchanged",
+    "png_abs": "/Users/aleksandrmajkin/Game1/Nabat/Nabat-V3-FirstDefense-Neon2/atlases/png/atlas_defense_vfx.png",
+    "webp_abs": "/Users/aleksandrmajkin/Game1/Nabat/Nabat-V3-FirstDefense-Neon2/atlases/webp/atlas_defense_vfx.webp",
+    "width": 768,
+    "height": 320,
+    "decoded_rgba_bytes": 983040,
+    "decoded_rgba_mib": 0.9375,
+    "frames": {
+      "fire_0": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 96,
+        "ax": 48,
+        "by": 82
+      },
+      "smoke_dark_0": {
+        "x": 384,
+        "y": 0,
+        "w": 96,
+        "h": 96,
+        "ax": 48,
+        "by": 84
+      },
+      "fire_1": {
+        "x": 96,
+        "y": 0,
+        "w": 96,
+        "h": 96,
+        "ax": 48,
+        "by": 82
+      },
+      "smoke_dark_1": {
+        "x": 480,
+        "y": 0,
+        "w": 96,
+        "h": 96,
+        "ax": 48,
+        "by": 84
+      },
+      "fire_2": {
+        "x": 192,
+        "y": 0,
+        "w": 96,
+        "h": 96,
+        "ax": 48,
+        "by": 82
+      },
+      "smoke_dark_2": {
+        "x": 576,
+        "y": 0,
+        "w": 96,
+        "h": 96,
+        "ax": 48,
+        "by": 84
+      },
+      "fire_3": {
+        "x": 288,
+        "y": 0,
+        "w": 96,
+        "h": 96,
+        "ax": 48,
+        "by": 82
+      },
+      "smoke_dark_3": {
+        "x": 672,
+        "y": 0,
+        "w": 96,
+        "h": 96,
+        "ax": 48,
+        "by": 84
+      },
+      "smoke_pale_0": {
+        "x": 0,
+        "y": 96,
+        "w": 96,
+        "h": 96,
+        "ax": 48,
+        "by": 84
+      },
+      "smoke_pale_1": {
+        "x": 96,
+        "y": 96,
+        "w": 96,
+        "h": 96,
+        "ax": 48,
+        "by": 84
+      },
+      "smoke_pale_2": {
+        "x": 192,
+        "y": 96,
+        "w": 96,
+        "h": 96,
+        "ax": 48,
+        "by": 84
+      },
+      "smoke_pale_3": {
+        "x": 288,
+        "y": 96,
+        "w": 96,
+        "h": 96,
+        "ax": 48,
+        "by": 84
+      },
+      "impact_spark_0": {
+        "x": 384,
+        "y": 96,
+        "w": 96,
+        "h": 96,
+        "ax": 48,
+        "by": 48
+      },
+      "impact_spark_1": {
+        "x": 480,
+        "y": 96,
+        "w": 96,
+        "h": 96,
+        "ax": 48,
+        "by": 48
+      },
+      "impact_spark_2": {
+        "x": 576,
+        "y": 96,
+        "w": 96,
+        "h": 96,
+        "ax": 48,
+        "by": 48
+      },
+      "watch_arrow": {
+        "x": 672,
+        "y": 128,
+        "w": 96,
+        "h": 32,
+        "ax": 76,
+        "by": 16
+      },
+      "bell_ring_0": {
+        "x": 0,
+        "y": 192,
+        "w": 128,
+        "h": 128,
+        "ax": 64,
+        "by": 64
+      },
+      "bell_ring_1": {
+        "x": 128,
+        "y": 192,
+        "w": 128,
+        "h": 128,
+        "ax": 64,
+        "by": 64
+      },
+      "light_halo_warm": {
+        "x": 256,
+        "y": 192,
+        "w": 128,
+        "h": 128,
+        "ax": 64,
+        "by": 64
+      },
+      "telegraph_arc_0": {
+        "x": 384,
+        "y": 224,
+        "w": 128,
+        "h": 64,
+        "ax": 64,
+        "by": 42
+      },
+      "telegraph_arc_1": {
+        "x": 512,
+        "y": 224,
+        "w": 128,
+        "h": 64,
+        "ax": 64,
+        "by": 42
+      },
+      "telegraph_arc_2": {
+        "x": 640,
+        "y": 224,
+        "w": 128,
+        "h": 64,
+        "ax": 64,
+        "by": 42
+      }
+    }
+  },
+  "total_frames": 72,
+  "hud_clearance": {
+    "approach": {
+      "375x812": {
+        "defender": {},
+        "enemy_wolf": {},
+        "enemy_goblin": {},
+        "defense_gate": {}
+      },
+      "896x414": {
+        "defender": {},
+        "enemy_wolf": {},
+        "enemy_goblin": {},
+        "defense_gate": {}
+      }
+    },
+    "clash": {
+      "375x812": {
+        "defender": {},
+        "enemy_wolf": {},
+        "enemy_goblin": {},
+        "defense_gate": {}
+      },
+      "896x414": {
+        "defender": {},
+        "enemy_wolf": {},
+        "enemy_goblin": {},
+        "defense_gate": {}
+      }
+    },
+    "aftermath": {
+      "375x812": {
+        "defender": {},
+        "enemy_wolf": {},
+        "enemy_goblin": {},
+        "defense_gate": {}
+      },
+      "896x414": {
+        "defender": {},
+        "enemy_wolf": {},
+        "enemy_goblin": {},
+        "defense_gate": {}
+      }
+    }
+  }
+}

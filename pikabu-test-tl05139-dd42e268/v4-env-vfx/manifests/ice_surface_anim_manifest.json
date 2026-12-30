@@ -1,0 +1,853 @@
+{
+  "schema": "nabat-ice-surface-anim-manifest-v1",
+  "packId": "TL04.31-IceAnimation-Neon1-0136",
+  "track": "v4_active_passable_surface",
+  "author": "Neon1 (Gemini Neon Extra High)",
+  "status": "ISOLATED_VISUAL_ANIMATION_MODULE_UNINTEGRATED",
+  "sourcePin": {
+    "packId": "TL04.28-IcePass-Neon1-0045",
+    "reportPath": "Nabat/docs/nabat-revamp/evidence/TL04.28-IcePass-Neon1-0045/REPORT.md",
+    "reportSha256": "91f6b019de889eb7d5f81201eee8bc1736275a925915d70e275bc9bc439aa415",
+    "externalGenerationUsed": false
+  },
+  "honestMechanicsContract": {
+    "matchesCurrentEngine": "Combined-V3 (preview.html SHA 43472847a97eb7a609de1767933c5746ed48c116e57a03dfe41e3ae8bf834bd2)",
+    "physicalBarrierPresentInEngine": false,
+    "impenetrableWallSimulated": false,
+    "empoweredTier2Enabled": false,
+    "renderLayers": {
+      "surface": "L1 (under fighters)",
+      "heatMeltOverlay": "L5 (over fighters)"
+    },
+    "authoritativeTrigger": "elVisualSnapshot / elReadCell (frost > 0 && fire === 0 && !lava && wet < 255)",
+    "wetVsDryDistinction": {
+      "wetFrost": "70 < wet < 255 && frost > 0 -> full glazed insulating crust with crisp rim",
+      "dryFrost": "wet <= 70 && frost > 0 -> translucent hoarfrost (alpha 0.62, patch tile, no heavy wet-puddle rim)"
+    },
+    "restoreContract": "On battle reload/restore (R.t > 0 || evSeq > 0 || hydrated snapshot), snap immediately to current frost phase (steady/crack/critical/calm) with ZERO appear/grow/shatter/steam replay.",
+    "cleanReturnContract": "Once frost === 0 and melt handoff completes (or immediately on restore with frost === 0), draw 0 ice pixels so underlying mechanics wet/dry surface takes over cleanly."
+  },
+  "sequences": {
+    "appear": {
+      "durationSec": 0.42,
+      "loop": false,
+      "trigger": "live onset prevFrost === 0 -> frost > 0 (never on reload restore)",
+      "fullFrames": [
+        "surf_appear_f1",
+        "surf_appear_f2",
+        "surf_appear_f3"
+      ],
+      "ecoFrames": [
+        "surf_appear_f2"
+      ],
+      "frameTimesSec": [
+        0.13,
+        0.14,
+        0.15
+      ]
+    },
+    "grow": {
+      "durationSec": 0.46,
+      "loop": false,
+      "trigger": "follows appear while frost >= 125 (never on reload restore)",
+      "fullFrames": [
+        "surf_grow_f1",
+        "surf_grow_f2",
+        "surf_grow_f3"
+      ],
+      "ecoFrames": [
+        "surf_grow_f2"
+      ],
+      "frameTimesSec": [
+        0.15,
+        0.16,
+        0.15
+      ]
+    },
+    "steady": {
+      "fps": 1.8,
+      "loop": true,
+      "frostRange": [
+        125,
+        255
+      ],
+      "fullFrames": [
+        "surf_steady_f1",
+        "surf_steady_f2"
+      ],
+      "ecoFrames": [
+        "surf_steady_f1"
+      ],
+      "reducedMotionFrame": "surf_steady_f1"
+    },
+    "crack": {
+      "frostRange": [
+        55,
+        124
+      ],
+      "loop": false,
+      "fullFrames": [
+        "surf_crack_f1",
+        "surf_crack_f2"
+      ],
+      "ecoFrames": [
+        "surf_crack_f2"
+      ],
+      "frostThresholds": [
+        90,
+        55
+      ]
+    },
+    "critical": {
+      "frostRange": [
+        1,
+        54
+      ],
+      "loop": false,
+      "fullFrames": [
+        "surf_critical_f1",
+        "surf_critical_f2"
+      ],
+      "ecoFrames": [
+        "surf_critical_f1"
+      ],
+      "frostThresholds": [
+        28,
+        1
+      ]
+    },
+    "melt": {
+      "durationSec": 0.95,
+      "loop": false,
+      "trigger": "live transition prevFrost > 0 -> frost === 0 (natural elDry thaw; never on reload restore)",
+      "fullFrames": [
+        "surf_melt_f1",
+        "surf_melt_f2",
+        "surf_melt_f3"
+      ],
+      "ecoFrames": [
+        "surf_melt_f1",
+        "surf_melt_f2"
+      ],
+      "frameTimesSec": [
+        0.34,
+        0.33,
+        0.28
+      ]
+    },
+    "thaw_steam": {
+      "durationSec": 0.85,
+      "loop": false,
+      "trigger": "live thaw steam in L5 (Full only; never on reload restore)",
+      "fullFrames": [
+        "surf_steam_f1",
+        "surf_steam_f2"
+      ],
+      "ecoFrames": []
+    },
+    "modular": {
+      "patchTile": "surf_patch_tile"
+    }
+  },
+  "memoryPolicy": {
+    "lazyLoadOnDemand": true,
+    "zeroBytesBeforeFirstFrost": true,
+    "mutuallyExclusiveTiers": true,
+    "neverHoldFullAndEcoSimultaneously": true,
+    "reusesExistingPv2MaskBuffers": true,
+    "zeroNewFullscreenBuffers": true,
+    "disposeClearsImageRefs": true
+  },
+  "tiers": {
+    "full": {
+      "atlasKey": "atlas_ice_surface_full",
+      "decodedRgbaBytes": 2228224,
+      "decodedRgbaMiB": 2.125,
+      "webpBytes": 202074,
+      "pngBytes": 704297,
+      "atlas": {
+        "width": 1024,
+        "height": 544,
+        "decodedRgbaBytes": 2228224,
+        "decodedRgbaMiB": 2.125,
+        "png": {
+          "file": "atlases/full/atlas_ice_surface_full.png",
+          "bytes": 704297,
+          "sha256": "9282b9fa84978136cb5592f35e9accaa32dbf4024ce70926ada069dbe55e6201"
+        },
+        "webp": {
+          "file": "atlases/full/atlas_ice_surface_full.webp",
+          "bytes": 202074,
+          "quality": 84,
+          "sha256": "57f349aa2061b3057ef6b6ee30ddc17b806929653a9587f3772544abae6f2d56"
+        },
+        "frameCount": 18,
+        "frames": {
+          "surf_steam_f2": {
+            "x": 4,
+            "y": 4,
+            "w": 201,
+            "h": 111,
+            "origW": 225,
+            "origH": 169,
+            "trimX": 22,
+            "trimY": 18,
+            "pivotX": 90.5,
+            "pivotY": 117.2,
+            "pivotNorm": [
+              0.5,
+              0.8
+            ],
+            "worldSize": [
+              128,
+              96
+            ],
+            "phase": "thaw_steam",
+            "layer": "L5",
+            "blend": "source-over",
+            "source": "18_ice_thaw_steam_wisp.png"
+          },
+          "surf_steam_f1": {
+            "x": 209,
+            "y": 4,
+            "w": 199,
+            "h": 106,
+            "origW": 225,
+            "origH": 169,
+            "trimX": 24,
+            "trimY": 33,
+            "pivotX": 88.5,
+            "pivotY": 102.2,
+            "pivotNorm": [
+              0.5,
+              0.8
+            ],
+            "worldSize": [
+              128,
+              96
+            ],
+            "phase": "thaw_steam",
+            "layer": "L5",
+            "blend": "source-over",
+            "source": "18_ice_thaw_steam_wisp.png"
+          },
+          "surf_patch_tile": {
+            "x": 412,
+            "y": 4,
+            "w": 192,
+            "h": 85,
+            "origW": 225,
+            "origH": 169,
+            "trimX": 14,
+            "trimY": 46,
+            "pivotX": 98.5,
+            "pivotY": 41.88,
+            "pivotNorm": [
+              0.5,
+              0.52
+            ],
+            "worldSize": [
+              120,
+              90
+            ],
+            "phase": "modular",
+            "layer": "L1",
+            "blend": "source-over",
+            "source": "03_ice_crust_patch_tile.png"
+          },
+          "surf_appear_f2": {
+            "x": 608,
+            "y": 4,
+            "w": 283,
+            "h": 83,
+            "origW": 338,
+            "origH": 225,
+            "trimX": 24,
+            "trimY": 105,
+            "pivotX": 145.0,
+            "pivotY": 39.0,
+            "pivotNorm": [
+              0.5,
+              0.64
+            ],
+            "worldSize": [
+              198,
+              132
+            ],
+            "phase": "appear",
+            "layer": "L1",
+            "blend": "source-over",
+            "source": "01_ice_wet_crust_seed.png"
+          },
+          "surf_appear_f3": {
+            "x": 4,
+            "y": 119,
+            "w": 283,
+            "h": 83,
+            "origW": 338,
+            "origH": 225,
+            "trimX": 24,
+            "trimY": 105,
+            "pivotX": 145.0,
+            "pivotY": 39.0,
+            "pivotNorm": [
+              0.5,
+              0.64
+            ],
+            "worldSize": [
+              198,
+              132
+            ],
+            "phase": "appear",
+            "layer": "L1",
+            "blend": "source-over",
+            "source": "01+02_morph"
+          },
+          "surf_crack_f1": {
+            "x": 291,
+            "y": 119,
+            "w": 275,
+            "h": 83,
+            "origW": 338,
+            "origH": 225,
+            "trimX": 29,
+            "trimY": 105,
+            "pivotX": 140.0,
+            "pivotY": 39.0,
+            "pivotNorm": [
+              0.5,
+              0.64
+            ],
+            "worldSize": [
+              198,
+              132
+            ],
+            "phase": "crack",
+            "layer": "L1",
+            "blend": "source-over",
+            "source": "02_ice_crust_forming.png"
+          },
+          "surf_crack_f2": {
+            "x": 570,
+            "y": 119,
+            "w": 275,
+            "h": 83,
+            "origW": 338,
+            "origH": 225,
+            "trimX": 29,
+            "trimY": 105,
+            "pivotX": 140.0,
+            "pivotY": 39.0,
+            "pivotNorm": [
+              0.5,
+              0.64
+            ],
+            "worldSize": [
+              198,
+              132
+            ],
+            "phase": "crack",
+            "layer": "L1",
+            "blend": "source-over",
+            "source": "02_ice_crust_forming.png"
+          },
+          "surf_grow_f1": {
+            "x": 4,
+            "y": 206,
+            "w": 275,
+            "h": 83,
+            "origW": 338,
+            "origH": 225,
+            "trimX": 29,
+            "trimY": 105,
+            "pivotX": 140.0,
+            "pivotY": 39.0,
+            "pivotNorm": [
+              0.5,
+              0.64
+            ],
+            "worldSize": [
+              198,
+              132
+            ],
+            "phase": "grow",
+            "layer": "L1",
+            "blend": "source-over",
+            "source": "02_ice_crust_forming.png"
+          },
+          "surf_grow_f2": {
+            "x": 283,
+            "y": 206,
+            "w": 275,
+            "h": 83,
+            "origW": 338,
+            "origH": 225,
+            "trimX": 29,
+            "trimY": 105,
+            "pivotX": 140.0,
+            "pivotY": 39.0,
+            "pivotNorm": [
+              0.5,
+              0.64
+            ],
+            "worldSize": [
+              198,
+              132
+            ],
+            "phase": "grow",
+            "layer": "L1",
+            "blend": "source-over",
+            "source": "02_ice_crust_forming.png"
+          },
+          "surf_grow_f3": {
+            "x": 562,
+            "y": 206,
+            "w": 275,
+            "h": 83,
+            "origW": 338,
+            "origH": 225,
+            "trimX": 29,
+            "trimY": 105,
+            "pivotX": 140.0,
+            "pivotY": 39.0,
+            "pivotNorm": [
+              0.5,
+              0.64
+            ],
+            "worldSize": [
+              198,
+              132
+            ],
+            "phase": "grow",
+            "layer": "L1",
+            "blend": "source-over",
+            "source": "02_ice_crust_forming.png"
+          },
+          "surf_steady_f1": {
+            "x": 4,
+            "y": 293,
+            "w": 275,
+            "h": 83,
+            "origW": 338,
+            "origH": 225,
+            "trimX": 29,
+            "trimY": 105,
+            "pivotX": 140.0,
+            "pivotY": 39.0,
+            "pivotNorm": [
+              0.5,
+              0.64
+            ],
+            "worldSize": [
+              198,
+              132
+            ],
+            "phase": "steady",
+            "layer": "L1",
+            "blend": "source-over",
+            "source": "02_ice_crust_forming.png"
+          },
+          "surf_steady_f2": {
+            "x": 283,
+            "y": 293,
+            "w": 275,
+            "h": 83,
+            "origW": 338,
+            "origH": 225,
+            "trimX": 29,
+            "trimY": 105,
+            "pivotX": 140.0,
+            "pivotY": 39.0,
+            "pivotNorm": [
+              0.5,
+              0.64
+            ],
+            "worldSize": [
+              198,
+              132
+            ],
+            "phase": "steady",
+            "layer": "L1",
+            "blend": "source-over",
+            "source": "02_ice_crust_forming.png"
+          },
+          "surf_appear_f1": {
+            "x": 562,
+            "y": 293,
+            "w": 277,
+            "h": 81,
+            "origW": 338,
+            "origH": 225,
+            "trimX": 27,
+            "trimY": 106,
+            "pivotX": 142.0,
+            "pivotY": 38.0,
+            "pivotNorm": [
+              0.5,
+              0.64
+            ],
+            "worldSize": [
+              198,
+              132
+            ],
+            "phase": "appear",
+            "layer": "L1",
+            "blend": "source-over",
+            "source": "01_ice_wet_crust_seed.png"
+          },
+          "surf_critical_f1": {
+            "x": 4,
+            "y": 380,
+            "w": 269,
+            "h": 79,
+            "origW": 338,
+            "origH": 225,
+            "trimX": 32,
+            "trimY": 106,
+            "pivotX": 137.0,
+            "pivotY": 38.0,
+            "pivotNorm": [
+              0.5,
+              0.64
+            ],
+            "worldSize": [
+              198,
+              132
+            ],
+            "phase": "critical",
+            "layer": "L1",
+            "blend": "source-over",
+            "source": "02+17_flat_floes"
+          },
+          "surf_critical_f2": {
+            "x": 277,
+            "y": 380,
+            "w": 264,
+            "h": 76,
+            "origW": 338,
+            "origH": 225,
+            "trimX": 37,
+            "trimY": 109,
+            "pivotX": 132.0,
+            "pivotY": 35.0,
+            "pivotNorm": [
+              0.5,
+              0.64
+            ],
+            "worldSize": [
+              198,
+              132
+            ],
+            "phase": "critical",
+            "layer": "L1",
+            "blend": "source-over",
+            "source": "02+17_flat_floes"
+          },
+          "surf_melt_f1": {
+            "x": 545,
+            "y": 380,
+            "w": 264,
+            "h": 76,
+            "origW": 338,
+            "origH": 225,
+            "trimX": 37,
+            "trimY": 109,
+            "pivotX": 132.0,
+            "pivotY": 35.0,
+            "pivotNorm": [
+              0.5,
+              0.64
+            ],
+            "worldSize": [
+              198,
+              132
+            ],
+            "phase": "melt",
+            "layer": "L1",
+            "blend": "source-over",
+            "source": "17_ice_thaw_melt_puddle.png"
+          },
+          "surf_melt_f2": {
+            "x": 4,
+            "y": 463,
+            "w": 264,
+            "h": 76,
+            "origW": 338,
+            "origH": 225,
+            "trimX": 37,
+            "trimY": 109,
+            "pivotX": 132.0,
+            "pivotY": 35.0,
+            "pivotNorm": [
+              0.5,
+              0.64
+            ],
+            "worldSize": [
+              198,
+              132
+            ],
+            "phase": "melt",
+            "layer": "L1",
+            "blend": "source-over",
+            "source": "17_ice_thaw_melt_puddle.png"
+          },
+          "surf_melt_f3": {
+            "x": 272,
+            "y": 463,
+            "w": 263,
+            "h": 75,
+            "origW": 338,
+            "origH": 225,
+            "trimX": 37,
+            "trimY": 110,
+            "pivotX": 132.0,
+            "pivotY": 34.0,
+            "pivotNorm": [
+              0.5,
+              0.64
+            ],
+            "worldSize": [
+              198,
+              132
+            ],
+            "phase": "melt",
+            "layer": "L1",
+            "blend": "source-over",
+            "source": "17_ice_thaw_melt_puddle.png"
+          }
+        }
+      }
+    },
+    "eco": {
+      "atlasKey": "atlas_ice_surface_eco",
+      "decodedRgbaBytes": 327680,
+      "decodedRgbaMiB": 0.3125,
+      "webpBytes": 40270,
+      "pngBytes": 119920,
+      "ecoGuarantees": [
+        "Preserves crisp non-conductive white ice crust rim",
+        "Preserves appear -> grow -> steady -> crack -> critical -> melt -> calm lifecycle",
+        "Preserves wet-frost vs dry-frost distinction and conductive meltwater return",
+        "Omits secondary steam wisps, step scuffs, rim extras, and micro-shimmer frames"
+      ],
+      "atlas": {
+        "width": 512,
+        "height": 160,
+        "decodedRgbaBytes": 327680,
+        "decodedRgbaMiB": 0.3125,
+        "png": {
+          "file": "atlases/eco/atlas_ice_surface_eco.png",
+          "bytes": 119920,
+          "sha256": "4366f89f7936f49915479994b297304e0d0183ebee121517ab95f934874216d5"
+        },
+        "webp": {
+          "file": "atlases/eco/atlas_ice_surface_eco.webp",
+          "bytes": 40270,
+          "quality": 78,
+          "sha256": "e1bba0523114cb95623209a8e29330b233296d03546a93215d50196867dc97ff"
+        },
+        "frameCount": 8,
+        "frames": {
+          "surf_patch_tile": {
+            "x": 4,
+            "y": 4,
+            "w": 109,
+            "h": 49,
+            "origW": 128,
+            "origH": 96,
+            "trimX": 8,
+            "trimY": 25,
+            "pivotX": 56.0,
+            "pivotY": 24.92,
+            "pivotNorm": [
+              0.5,
+              0.52
+            ],
+            "worldSize": [
+              120,
+              90
+            ],
+            "phase": "modular",
+            "layer": "L1",
+            "blend": "source-over",
+            "source": "03_ice_crust_patch_tile.png"
+          },
+          "surf_appear_f2": {
+            "x": 117,
+            "y": 4,
+            "w": 160,
+            "h": 48,
+            "origW": 192,
+            "origH": 128,
+            "trimX": 15,
+            "trimY": 59,
+            "pivotX": 81.0,
+            "pivotY": 22.92,
+            "pivotNorm": [
+              0.5,
+              0.64
+            ],
+            "worldSize": [
+              198,
+              132
+            ],
+            "phase": "appear",
+            "layer": "L1",
+            "blend": "source-over",
+            "source": "01_ice_wet_crust_seed.png"
+          },
+          "surf_crack_f2": {
+            "x": 281,
+            "y": 4,
+            "w": 158,
+            "h": 48,
+            "origW": 192,
+            "origH": 128,
+            "trimX": 15,
+            "trimY": 59,
+            "pivotX": 81.0,
+            "pivotY": 22.92,
+            "pivotNorm": [
+              0.5,
+              0.64
+            ],
+            "worldSize": [
+              198,
+              132
+            ],
+            "phase": "crack",
+            "layer": "L1",
+            "blend": "source-over",
+            "source": "02_ice_crust_forming.png"
+          },
+          "surf_grow_f2": {
+            "x": 4,
+            "y": 57,
+            "w": 158,
+            "h": 48,
+            "origW": 192,
+            "origH": 128,
+            "trimX": 15,
+            "trimY": 59,
+            "pivotX": 81.0,
+            "pivotY": 22.92,
+            "pivotNorm": [
+              0.5,
+              0.64
+            ],
+            "worldSize": [
+              198,
+              132
+            ],
+            "phase": "grow",
+            "layer": "L1",
+            "blend": "source-over",
+            "source": "02_ice_crust_forming.png"
+          },
+          "surf_steady_f1": {
+            "x": 166,
+            "y": 57,
+            "w": 158,
+            "h": 48,
+            "origW": 192,
+            "origH": 128,
+            "trimX": 15,
+            "trimY": 59,
+            "pivotX": 81.0,
+            "pivotY": 22.92,
+            "pivotNorm": [
+              0.5,
+              0.64
+            ],
+            "worldSize": [
+              198,
+              132
+            ],
+            "phase": "steady",
+            "layer": "L1",
+            "blend": "source-over",
+            "source": "02_ice_crust_forming.png"
+          },
+          "surf_critical_f1": {
+            "x": 328,
+            "y": 57,
+            "w": 152,
+            "h": 47,
+            "origW": 192,
+            "origH": 128,
+            "trimX": 19,
+            "trimY": 59,
+            "pivotX": 77.0,
+            "pivotY": 22.92,
+            "pivotNorm": [
+              0.5,
+              0.64
+            ],
+            "worldSize": [
+              198,
+              132
+            ],
+            "phase": "critical",
+            "layer": "L1",
+            "blend": "source-over",
+            "source": "02+17_flat_floes"
+          },
+          "surf_melt_f1": {
+            "x": 4,
+            "y": 109,
+            "w": 150,
+            "h": 46,
+            "origW": 192,
+            "origH": 128,
+            "trimX": 21,
+            "trimY": 60,
+            "pivotX": 75.0,
+            "pivotY": 21.92,
+            "pivotNorm": [
+              0.5,
+              0.64
+            ],
+            "worldSize": [
+              198,
+              132
+            ],
+            "phase": "melt",
+            "layer": "L1",
+            "blend": "source-over",
+            "source": "17_ice_thaw_melt_puddle.png"
+          },
+          "surf_melt_f2": {
+            "x": 158,
+            "y": 109,
+            "w": 150,
+            "h": 45,
+            "origW": 192,
+            "origH": 128,
+            "trimX": 21,
+            "trimY": 61,
+            "pivotX": 75.0,
+            "pivotY": 20.92,
+            "pivotNorm": [
+              0.5,
+              0.64
+            ],
+            "worldSize": [
+              198,
+              132
+            ],
+            "phase": "melt",
+            "layer": "L1",
+            "blend": "source-over",
+            "source": "17_ice_thaw_melt_puddle.png"
+          }
+        }
+      }
+    }
+  },
+  "pixelQa": {
+    "count": 18,
+    "cornerAlphaPass": 18,
+    "borderAlphaMax": 0,
+    "transparentRgbMax": 0
+  }
+}
