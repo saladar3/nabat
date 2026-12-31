@@ -1,0 +1,556 @@
+{
+  "schema": "nabat-rime-crystal-manifest-v1",
+  "packId": "TL04.36-RimeArtwork-Neon1-0333",
+  "author": "Neon1 (Gemini Neon Extra High)",
+  "status": "ISOLATED_RIME_ART_AND_MODULE_UNINTEGRATED",
+  "sourcePins": {
+    "tl0435Neon1Report": {
+      "path": "Nabat/docs/nabat-revamp/evidence/TL04.35-ActualIceVisualReview-Neon1-0324/REPORT.md",
+      "sha256": "4fa9a068a62dd26cc99a733b8655ac1d2dabf802aa5717f05e59d360c894e303"
+    },
+    "tl0435Ds3Diagnosis": {
+      "path": "Nabat/docs/nabat-revamp/evidence/TL04.35-IceAtlasEcoDiagnosis-DS3-0324/REPORT.md",
+      "sha256": "c2f94e88638bda76abcb95e3f5a2ba60d35d07c90e59094634b9e4a605f17af8"
+    },
+    "tl0431SolidIceRoutes": {
+      "path": "Nabat/docs/nabat-revamp/evidence/TL04.31-IceAnimation-Neon1-0136/V4_ICE_ROUTES.json",
+      "sha256": "6e9982898e7604dc49d7986679a67b708a251525de96d974aca710b6f4e0b4c6",
+      "unchanged": true
+    }
+  },
+  "semantics": {
+    "artOnlyRework": true,
+    "mechanicsOrThresholdsChanged": false,
+    "condition": "wet <= 70 && frost > 0 && fire === 0 && lava === 0 (weak dry rime; solid ice remains wet > 70 via TL04.31)",
+    "renderLayer": "L1 (ground plane strictly under units and hero)",
+    "perspectiveDeg": 48,
+    "foreshorteningY": 0.52,
+    "barrierVisualAllowed": false,
+    "empoweredAllowed": false,
+    "solidIceReplaced": false,
+    "replacesLegacy": "PV2 1b frostFieldPatches semi-transparent white ellipse rgba(198,224,240,0.56)"
+  },
+  "iphoneXrBudget": {
+    "targetDevice": "iPhone XR (Apple A12 Bionic, 3 GB RAM, 828x1792 / 896x414 @ DPR 2, 60 Hz WKWebView)",
+    "onDemandResidentBytesBeforeRime": 0,
+    "fullDecodedRgbaBytes": 655360,
+    "fullDecodedRgbaMiB": 0.625,
+    "ecoDecodedRgbaBytes": 196608,
+    "ecoDecodedRgbaMiB": 0.1875,
+    "combinedWithTl0431FullMiB": 2.75,
+    "combinedWithTl0431EcoMiB": 0.5,
+    "fullAndEcoMutuallyExclusive": true,
+    "maxPatchesFull": 8,
+    "maxPatchesEco": 6,
+    "maxDrawCallsPerFrameFull": 12,
+    "maxDrawCallsPerFrameEco": 6,
+    "newFullscreenCanvases": 0,
+    "forbiddenInHotLoop": [
+      "ctx.shadowBlur",
+      "ctx.filter",
+      "createRadialGradient",
+      "createLinearGradient",
+      "per-cell drawImage (405x)",
+      "globalCompositeOperation churn"
+    ],
+    "targetCpuGpuMsFull": 0.45,
+    "targetCpuGpuMsEco": 0.2
+  },
+  "sequences": {
+    "spread": {
+      "durationSec": 0.62,
+      "splitsSec": [
+        0.18,
+        0.38,
+        0.62
+      ],
+      "fullFrames": [
+        "rime_spread_f1",
+        "rime_spread_f2",
+        "rime_spread_f3"
+      ],
+      "ecoFrames": [
+        "rime_spread_f2"
+      ],
+      "suppressedOnReloadRestore": true
+    },
+    "steady": {
+      "frostRange": [
+        90,
+        255
+      ],
+      "fullVariants": [
+        "rime_steady_a",
+        "rime_steady_b"
+      ],
+      "fullShimmerFrame": "rime_steady_shimmer",
+      "shimmerHz": 1.15,
+      "ecoVariants": [
+        "rime_steady_a",
+        "rime_steady_b"
+      ],
+      "reducedMotionStatic": true
+    },
+    "thin": {
+      "frostRange": [
+        15,
+        89
+      ],
+      "midThreshold": 45,
+      "fullFrames": [
+        "rime_thin_f1",
+        "rime_thin_f2"
+      ],
+      "ecoFrames": [
+        "rime_thin_f1"
+      ]
+    },
+    "vanish": {
+      "frostRange": [
+        0,
+        14
+      ],
+      "liveFadeSec": 0.8,
+      "fullFrames": [
+        "rime_vanish_f1",
+        "rime_vanish_f2"
+      ],
+      "ecoFrames": [
+        "rime_vanish_f1"
+      ],
+      "cleanReturnZeroPx": true
+    }
+  },
+  "qa": {
+    "pixelHygieneMastersPass": "12/12",
+    "gutterPx": 4,
+    "rtNight032Contrast": {
+      "rime_spread_f1": {
+        "nightBgRelL": 0.0258,
+        "crystalPeakCR": 3.1,
+        "crystalMeanCR": 2.43
+      },
+      "rime_spread_f2": {
+        "nightBgRelL": 0.0258,
+        "crystalPeakCR": 3.28,
+        "crystalMeanCR": 2.29
+      },
+      "rime_steady_a": {
+        "nightBgRelL": 0.0258,
+        "crystalPeakCR": 3.56,
+        "crystalMeanCR": 2.54
+      },
+      "rime_thin_f1": {
+        "nightBgRelL": 0.0258,
+        "crystalPeakCR": 2.87,
+        "crystalMeanCR": 2.17
+      },
+      "rime_vanish_f1": {
+        "nightBgRelL": 0.0258,
+        "crystalPeakCR": 2.04,
+        "crystalMeanCR": 1.86
+      }
+    },
+    "rimeVsSolidIceGroundVisibility": {
+      "rimeSteadyA": {
+        "footprintGroundVisibilityPct": 75.79,
+        "footprintOpenClearPct": 56.34,
+        "footprintMeanAlpha": 0.2421
+      },
+      "rimeSpreadF2": {
+        "footprintGroundVisibilityPct": 89.1,
+        "footprintOpenClearPct": 74.7,
+        "footprintMeanAlpha": 0.109
+      },
+      "solidIceSteadyF1_TL0431": {
+        "footprintGroundVisibilityPct": 11.1,
+        "footprintOpenClearPct": 4.46,
+        "footprintMeanAlpha": 0.889
+      },
+      "legacyWhiteCircle_en06": {
+        "footprintGroundVisibilityPct": 44.0,
+        "footprintOpenClearPct": 0.0,
+        "footprintMeanAlpha": 0.56,
+        "note": "Single ellipse fill 0.56; stacked 2-3x overlaps drop ground visibility to ~15-20% milky veil"
+      }
+    }
+  },
+  "atlases": {
+    "full": {
+      "w": 512,
+      "h": 320,
+      "decodedRgbaBytes": 655360,
+      "frameCount": 12,
+      "webp": {
+        "file": "atlases/full/atlas_rime_crystals_full.webp",
+        "bytes": 82236,
+        "sha256": "ee0359f60b5dcccf0a99e3769ab2b9989c5e316fb5be51276d0326c1f795ad35"
+      },
+      "png": {
+        "file": "atlases/full/atlas_rime_crystals_full.png",
+        "bytes": 156442,
+        "sha256": "df14cf28a9f7ea7fb97ad271cbaddb39eb59de291ba99b271a59ea97607e59dd"
+      },
+      "frames": {
+        "rime_steady_b": {
+          "x": 4,
+          "y": 4,
+          "w": 161,
+          "h": 72,
+          "origW": 192,
+          "origH": 110,
+          "trimX": 14,
+          "trimY": 22,
+          "pivotX": 82.0,
+          "pivotY": 33.0,
+          "worldW": 152,
+          "worldH": 86,
+          "phase": "steady",
+          "visibility": {
+            "footprintGroundVisibilityPct": 75.0,
+            "footprintOpenClearPct": 54.31,
+            "footprintMeanAlpha": 0.25
+          }
+        },
+        "rime_spread_f3": {
+          "x": 169,
+          "y": 4,
+          "w": 162,
+          "h": 66,
+          "origW": 192,
+          "origH": 110,
+          "trimX": 12,
+          "trimY": 22,
+          "pivotX": 84.0,
+          "pivotY": 33.0,
+          "worldW": 152,
+          "worldH": 86,
+          "phase": "spread",
+          "visibility": {
+            "footprintGroundVisibilityPct": 79.13,
+            "footprintOpenClearPct": 58.82,
+            "footprintMeanAlpha": 0.2087
+          }
+        },
+        "rime_steady_a": {
+          "x": 335,
+          "y": 4,
+          "w": 162,
+          "h": 66,
+          "origW": 192,
+          "origH": 110,
+          "trimX": 12,
+          "trimY": 22,
+          "pivotX": 84.0,
+          "pivotY": 33.0,
+          "worldW": 152,
+          "worldH": 86,
+          "phase": "steady",
+          "visibility": {
+            "footprintGroundVisibilityPct": 75.79,
+            "footprintOpenClearPct": 56.34,
+            "footprintMeanAlpha": 0.2421
+          }
+        },
+        "rime_steady_shimmer": {
+          "x": 4,
+          "y": 80,
+          "w": 162,
+          "h": 66,
+          "origW": 192,
+          "origH": 110,
+          "trimX": 12,
+          "trimY": 22,
+          "pivotX": 84.0,
+          "pivotY": 33.0,
+          "worldW": 152,
+          "worldH": 86,
+          "phase": "steady",
+          "visibility": {
+            "footprintGroundVisibilityPct": 75.72,
+            "footprintOpenClearPct": 56.3,
+            "footprintMeanAlpha": 0.2428
+          }
+        },
+        "rime_thin_f1": {
+          "x": 170,
+          "y": 80,
+          "w": 160,
+          "h": 65,
+          "origW": 192,
+          "origH": 110,
+          "trimX": 13,
+          "trimY": 23,
+          "pivotX": 83.0,
+          "pivotY": 32.0,
+          "worldW": 152,
+          "worldH": 86,
+          "phase": "thin",
+          "visibility": {
+            "footprintGroundVisibilityPct": 87.98,
+            "footprintOpenClearPct": 68.31,
+            "footprintMeanAlpha": 0.1202
+          }
+        },
+        "rime_spread_f2": {
+          "x": 334,
+          "y": 80,
+          "w": 138,
+          "h": 60,
+          "origW": 192,
+          "origH": 110,
+          "trimX": 23,
+          "trimY": 27,
+          "pivotX": 73.0,
+          "pivotY": 28.0,
+          "worldW": 152,
+          "worldH": 86,
+          "phase": "spread",
+          "visibility": {
+            "footprintGroundVisibilityPct": 89.1,
+            "footprintOpenClearPct": 74.7,
+            "footprintMeanAlpha": 0.109
+          }
+        },
+        "rime_thin_f2": {
+          "x": 4,
+          "y": 150,
+          "w": 130,
+          "h": 53,
+          "origW": 192,
+          "origH": 110,
+          "trimX": 30,
+          "trimY": 29,
+          "pivotX": 66.0,
+          "pivotY": 26.0,
+          "worldW": 152,
+          "worldH": 86,
+          "phase": "thin",
+          "visibility": {
+            "footprintGroundVisibilityPct": 96.9,
+            "footprintOpenClearPct": 91.52,
+            "footprintMeanAlpha": 0.031
+          }
+        },
+        "rime_spread_f1": {
+          "x": 138,
+          "y": 150,
+          "w": 106,
+          "h": 52,
+          "origW": 192,
+          "origH": 110,
+          "trimX": 40,
+          "trimY": 29,
+          "pivotX": 56.0,
+          "pivotY": 26.0,
+          "worldW": 152,
+          "worldH": 86,
+          "phase": "spread",
+          "visibility": {
+            "footprintGroundVisibilityPct": 97.34,
+            "footprintOpenClearPct": 94.3,
+            "footprintMeanAlpha": 0.0266
+          }
+        },
+        "rime_vanish_f1": {
+          "x": 248,
+          "y": 150,
+          "w": 108,
+          "h": 50,
+          "origW": 192,
+          "origH": 110,
+          "trimX": 40,
+          "trimY": 30,
+          "pivotX": 56.0,
+          "pivotY": 25.0,
+          "worldW": 152,
+          "worldH": 86,
+          "phase": "vanish",
+          "visibility": {
+            "footprintGroundVisibilityPct": 99.01,
+            "footprintOpenClearPct": 97.26,
+            "footprintMeanAlpha": 0.0099
+          }
+        },
+        "rime_vanish_f2": {
+          "x": 360,
+          "y": 150,
+          "w": 92,
+          "h": 47,
+          "origW": 192,
+          "origH": 110,
+          "trimX": 48,
+          "trimY": 32,
+          "pivotX": 48.0,
+          "pivotY": 23.0,
+          "worldW": 152,
+          "worldH": 86,
+          "phase": "vanish",
+          "visibility": {
+            "footprintGroundVisibilityPct": 99.71,
+            "footprintOpenClearPct": 99.13,
+            "footprintMeanAlpha": 0.0029
+          }
+        },
+        "rime_sprig_a": {
+          "x": 4,
+          "y": 207,
+          "w": 89,
+          "h": 41,
+          "origW": 120,
+          "origH": 70,
+          "trimX": 15,
+          "trimY": 15,
+          "pivotX": 45.0,
+          "pivotY": 20.0,
+          "worldW": 96,
+          "worldH": 54,
+          "phase": "accent",
+          "visibility": {
+            "footprintGroundVisibilityPct": 86.11,
+            "footprintOpenClearPct": 70.65,
+            "footprintMeanAlpha": 0.1389
+          }
+        },
+        "rime_sprig_b": {
+          "x": 97,
+          "y": 207,
+          "w": 86,
+          "h": 38,
+          "origW": 120,
+          "origH": 70,
+          "trimX": 23,
+          "trimY": 20,
+          "pivotX": 37.0,
+          "pivotY": 15.0,
+          "worldW": 96,
+          "worldH": 54,
+          "phase": "accent",
+          "visibility": {
+            "footprintGroundVisibilityPct": 87.45,
+            "footprintOpenClearPct": 73.22,
+            "footprintMeanAlpha": 0.1255
+          }
+        }
+      }
+    },
+    "eco": {
+      "w": 256,
+      "h": 192,
+      "decodedRgbaBytes": 196608,
+      "frameCount": 5,
+      "webp": {
+        "file": "atlases/eco/atlas_rime_crystals_eco.webp",
+        "bytes": 26356,
+        "sha256": "ec61302b3d5cb692330371f73c0ca7a321245f09c18a0f3ebe1560734fd2d5c0"
+      },
+      "png": {
+        "file": "atlases/eco/atlas_rime_crystals_eco.png",
+        "bytes": 47703,
+        "sha256": "4f58f38cb95fb2a25020019d4b6aee934c06e04f67a79cda59db9a03a21b1bd1"
+      },
+      "frames": {
+        "rime_steady_b": {
+          "x": 4,
+          "y": 4,
+          "w": 120,
+          "h": 53,
+          "origW": 142,
+          "origH": 81,
+          "trimX": 10,
+          "trimY": 16,
+          "pivotX": 61.0,
+          "pivotY": 24.5,
+          "worldW": 152,
+          "worldH": 86,
+          "phase": "steady",
+          "visibility": {
+            "footprintGroundVisibilityPct": 75.05,
+            "footprintOpenClearPct": 53.45,
+            "footprintMeanAlpha": 0.2495
+          }
+        },
+        "rime_steady_a": {
+          "x": 128,
+          "y": 4,
+          "w": 120,
+          "h": 49,
+          "origW": 142,
+          "origH": 81,
+          "trimX": 9,
+          "trimY": 16,
+          "pivotX": 62.0,
+          "pivotY": 24.5,
+          "worldW": 152,
+          "worldH": 86,
+          "phase": "steady",
+          "visibility": {
+            "footprintGroundVisibilityPct": 75.84,
+            "footprintOpenClearPct": 55.77,
+            "footprintMeanAlpha": 0.2416
+          }
+        },
+        "rime_thin_f1": {
+          "x": 4,
+          "y": 61,
+          "w": 118,
+          "h": 47,
+          "origW": 142,
+          "origH": 81,
+          "trimX": 10,
+          "trimY": 17,
+          "pivotX": 61.0,
+          "pivotY": 23.5,
+          "worldW": 152,
+          "worldH": 86,
+          "phase": "thin",
+          "visibility": {
+            "footprintGroundVisibilityPct": 87.98,
+            "footprintOpenClearPct": 66.77,
+            "footprintMeanAlpha": 0.1202
+          }
+        },
+        "rime_spread_f2": {
+          "x": 126,
+          "y": 61,
+          "w": 102,
+          "h": 44,
+          "origW": 142,
+          "origH": 81,
+          "trimX": 17,
+          "trimY": 20,
+          "pivotX": 54.0,
+          "pivotY": 20.5,
+          "worldW": 152,
+          "worldH": 86,
+          "phase": "spread",
+          "visibility": {
+            "footprintGroundVisibilityPct": 89.1,
+            "footprintOpenClearPct": 74.06,
+            "footprintMeanAlpha": 0.109
+          }
+        },
+        "rime_vanish_f1": {
+          "x": 4,
+          "y": 112,
+          "w": 80,
+          "h": 37,
+          "origW": 142,
+          "origH": 81,
+          "trimX": 29,
+          "trimY": 22,
+          "pivotX": 42.0,
+          "pivotY": 18.5,
+          "worldW": 152,
+          "worldH": 86,
+          "phase": "vanish",
+          "visibility": {
+            "footprintGroundVisibilityPct": 99.0,
+            "footprintOpenClearPct": 97.15,
+            "footprintMeanAlpha": 0.01
+          }
+        }
+      }
+    }
+  }
+}
