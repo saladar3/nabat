@@ -1,0 +1,35 @@
+/* Nabat self-hosted font candidate — OFL 1.1 — no external runtime requests.
+ *
+ * Philosopher Regular (subset): Copyright 2011 The Philosopher Project Authors
+ * (https://github.com/alexeiva/philosopher). SIL OFL 1.1; no Reserved Font Name.
+ * Full license: ./licenses/Philosopher-OFL.txt
+ *
+ * Nabat Sans Regular = RFN-renamed WOFF2 subset of PT Sans Regular.
+ * Original: Copyright (c) 2010, ParaType Ltd. (http://www.paratype.com/public),
+ * with Reserved Font Names "PT Sans", "PT Serif" and "ParaType".
+ * SIL OFL 1.1; full license and notices: ./licenses/PT-Sans-OFL.txt
+ * Primary family/full/PostScript names were changed to "Nabat Sans" /
+ * "Nabat Sans Regular" / "NabatSans-Regular" per OFL condition 3.
+ *
+ * Arrow/UI correction: the same pinned upstream fonts were subset as in
+ * C-font-ofl-candidate, then newly authored vector glyphs were added for the
+ * U+2192 arrows and the other preview UI symbols listed in NOTICE.md.
+ */
+
+@font-face {
+  font-family: "Philosopher";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("./fonts/philosopher-regular.woff2") format("woff2");
+  unicode-range: U+0020-007E,U+00A0,U+00A7,U+00AB,U+00B1,U+00B7,U+00BB,U+00D7,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026,U+2039-203A,U+20BD,U+2116,U+2191-2192,U+2194,U+21C4,U+2212,U+2248,U+2264-2265,U+25A3,U+25B2,U+25C0,U+25C6,U+25CB,U+25CE-25CF,U+2605,U+2620,U+2630,U+265B,U+2692,U+2713,U+2715,U+2717,U+2736,U+1F3B2,U+1F512,U+1F514;
+}
+
+@font-face {
+  font-family: "Nabat Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("./fonts/nabat-sans-regular.woff2") format("woff2");
+  unicode-range: U+0020-007E,U+00A0,U+00A7,U+00AB,U+00B1,U+00B7,U+00BB,U+00D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0491,U+04B0-04B1,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026,U+2039-203A,U+20BD,U+2116,U+2191-2192,U+2194,U+21C4,U+2212,U+2248,U+2264-2265,U+25A3,U+25B2,U+25C0,U+25C6,U+25CB,U+25CE-25CF,U+2605,U+2620,U+2630,U+265B,U+2692,U+2713,U+2715,U+2717,U+2736,U+1F3B2,U+1F512,U+1F514;
+}

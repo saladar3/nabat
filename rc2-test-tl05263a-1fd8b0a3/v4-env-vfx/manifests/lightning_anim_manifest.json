@@ -1,0 +1,1140 @@
+{
+  "schema": "nabat-lightning-surface-anim-manifest-v1",
+  "assignment": "Astra TL04.31 · Neon2 — Sequential Surface Lightning Propagation & Decay",
+  "status": "ISOLATED_VISUAL_ANIMATION_MODULE_FOR_DS3",
+  "compatible_bridge_schema": "nabat-v4-env-module-v1",
+  "compatible_bridge_version": "TL04.31-V4Integration-DS3-0136",
+  "provenance": {
+    "source_pack": "Nabat/docs/nabat-revamp/evidence/TL04.28-LightningWet-Neon2-0045",
+    "report_sha256": "20f9d6447c2183d0a287006a2a583481fa97150a734e7b59cf383243f2fc64e0",
+    "atlas_manifest_sha256": "2e9fee85a16c092142261e0cdc47ed1c6d579f83a0845be2ec7aff70d3e08ad8",
+    "new_generations": 0,
+    "allowed_sources_used": {
+      "surface_wet_pool": {
+        "source_pack": "TL04.28-LightningWet-Neon2-0045",
+        "rel_path": "modules/01_surface_dry_wet/surface_wet_pool_256x192.png",
+        "bytes": 52083,
+        "sha256": "ac7358638cc79eb3b0144682365eaafd40f63a7af391df4eab61bb9b80f71c2d"
+      },
+      "surface_wet_trail": {
+        "source_pack": "TL04.28-LightningWet-Neon2-0045",
+        "rel_path": "modules/01_surface_dry_wet/surface_wet_trail_320x160.png",
+        "bytes": 52662,
+        "sha256": "3fe0487d898c5430faf70f341160c0683ea9091e6fc05ea7fbac8fa960eb7629"
+      },
+      "surface_dry_wet_seam": {
+        "source_pack": "TL04.28-LightningWet-Neon2-0045",
+        "rel_path": "modules/01_surface_dry_wet/surface_dry_wet_seam_256x160.png",
+        "bytes": 43959,
+        "sha256": "7410f52d631cabcbbe7bd82f8892a59f34daa63c2005bf776f25d236c6b70ce8"
+      },
+      "surface_wet_ripples": {
+        "source_pack": "TL04.28-LightningWet-Neon2-0045",
+        "rel_path": "modules/01_surface_dry_wet/surface_wet_ripples_4f_512x128.png",
+        "bytes": 21589,
+        "sha256": "49d290d69439ba82281b47310fbe62584dd6fbc46cad5fa5cd0d57a17909f55b"
+      },
+      "strike_impact_crown": {
+        "source_pack": "TL04.28-LightningWet-Neon2-0045",
+        "rel_path": "modules/03_strike_and_branch/strike_impact_crown_4f_1024x256.png",
+        "bytes": 236306,
+        "sha256": "c0effed3f6115d58afbbf6615aa720c151136a34d35ec1b6710b9851e2727fec"
+      },
+      "branch_wet_pool_web": {
+        "source_pack": "TL04.28-LightningWet-Neon2-0045",
+        "rel_path": "modules/03_strike_and_branch/branch_wet_pool_web_4f_1024x192.png",
+        "bytes": 267198,
+        "sha256": "b1470a533b58aa730f912ee45298f3fd0590d2fdf99e7b2b1a437248fea89ea2"
+      },
+      "branch_wet_trail": {
+        "source_pack": "TL04.28-LightningWet-Neon2-0045",
+        "rel_path": "modules/03_strike_and_branch/branch_wet_trail_4f_1024x128.png",
+        "bytes": 95539,
+        "sha256": "237b2a1557aabebce81f3ad5920e408d5a6d7dd7dff6da5d24912927d9870199"
+      },
+      "branch_target_hit_node": {
+        "source_pack": "TL04.28-LightningWet-Neon2-0045",
+        "rel_path": "modules/03_strike_and_branch/branch_target_hit_node_4f_512x128.png",
+        "bytes": 55056,
+        "sha256": "18df128d19619e634643bd4f5e642569bd9df5c2ca1fc449a6f282af2a6d4596"
+      },
+      "reaction_steam_plume": {
+        "source_pack": "TL04.28-LightningWet-Neon2-0045",
+        "rel_path": "modules/04_reaction_and_decay/reaction_steam_plume_4f_512x128.png",
+        "bytes": 41265,
+        "sha256": "5460b00009b44ccae7be7ca9fa0a15429b846e5abd933ed4ede9581bc3166041"
+      },
+      "reaction_spark_droplets": {
+        "source_pack": "TL04.28-LightningWet-Neon2-0045",
+        "rel_path": "modules/04_reaction_and_decay/reaction_spark_droplets_4f_512x128.png",
+        "bytes": 8191,
+        "sha256": "7ad7a74b7964ff9f4c141f1d9f25a64d868780cd4ddf90e08e8aaf6ef5245934"
+      },
+      "decay_wet_afterglow": {
+        "source_pack": "TL04.28-LightningWet-Neon2-0045",
+        "rel_path": "modules/04_reaction_and_decay/decay_wet_afterglow_4f_1024x192.png",
+        "bytes": 151515,
+        "sha256": "24f8940c2782c9c18ec70b28a454049faaf558053d1b3f74f3a8a03c908819de"
+      },
+      "light_halo_standard": {
+        "source_pack": "TL04.28-LightningWet-Neon2-0045",
+        "rel_path": "modules/04_reaction_and_decay/light_halo_standard_128x128.png",
+        "bytes": 8288,
+        "sha256": "f9ebaf7d9d790356b89a8de2bf3bbff264f0d63fc887ebe6c18de2da22ea8ed0"
+      }
+    }
+  },
+  "semantics_v4_truth": {
+    "source_of_truth": "elVisualSnapshot / elReadCell / elReadEvents (read-only) via V4ENV state",
+    "wet_conductive_condition": "wet > 70 && frost === 0 && fire === 0 && lava === 0",
+    "dry_boundary_rule": "wet <= 70 stops conduction strictly (RLE cell-run clip; zero spill onto dry ground)",
+    "frost_boundary_rule": "frost > 0 stops conduction strictly (Neon1 ice pass zone)",
+    "zap_window_sec": 0.45,
+    "restore_rule": "Deterministic phase from (rt - zapT) / zap.remaining; ZERO strike crown, flash, or spark replay when hydratedFromSave/restoredPhaseOnly/impact===null",
+    "ally_damage_depicted": false,
+    "empowered_overcharge_depicted": false,
+    "aim_preglow_telegraph_depicted": false,
+    "forbidden_frames_in_active_atlases": [],
+    "quarantined_tl_mag_manifest": "metadata/tl_mag_optional_variants.json"
+  },
+  "phase_timeline_sec": {
+    "window_total": 0.45,
+    "ignition": {
+      "start": 0.0,
+      "end": 0.06,
+      "live_strike_crown": true,
+      "suppressed_on_restore": true
+    },
+    "propagation": {
+      "start": 0.02,
+      "end": 0.22,
+      "wavefront_sweep": [
+        0.0,
+        1.0
+      ],
+      "sequential_by_bfs_hop": true
+    },
+    "sustain": {
+      "start": 0.22,
+      "end": 0.3,
+      "full_calculated_chain": true
+    },
+    "decay": {
+      "start": 0.3,
+      "end": 0.45,
+      "decay_progress": [
+        0.0,
+        1.0
+      ],
+      "ends_at_zero_alpha": true
+    },
+    "calm_wet": {
+      "start": 0.45,
+      "elec_alpha": 0.0
+    }
+  },
+  "integration_options_for_ds3": {
+    "option_a_zero_route_delta": {
+      "description": "Register LightningSurfaceAnim.createV4Module() directly with existing V4ENV CATALOG (TL04.28 atlases at /v4-env-vfx/atlases/lightning/{full,eco}/). Uses progressive UV-rect reveal on allowed frames only.",
+      "full_rgba_mib": 3.0,
+      "eco_rgba_mib": 1.0
+    },
+    "option_b_lean_anim_atlas_swap": {
+      "description": "Mount TL04.31 lean sequential atlases (zero forbidden/TL-MAG frames packed) for 50% VRAM savings in both Full and Eco.",
+      "full_route_webp": "/v4-env-vfx/atlases/lightning/full/atlas_lightning_anim_full.webp",
+      "full_route_png": "/v4-env-vfx/atlases/lightning/full/atlas_lightning_anim_full.png",
+      "eco_route_webp": "/v4-env-vfx/atlases/lightning/eco/atlas_lightning_anim_eco.webp",
+      "eco_route_png": "/v4-env-vfx/atlases/lightning/eco/atlas_lightning_anim_eco.png",
+      "full_rgba_mib": 1.5,
+      "eco_rgba_mib": 0.5
+    }
+  },
+  "atlases": {
+    "full": {
+      "png": "atlases/full/atlas_lightning_anim_full.png",
+      "webp": "atlases/full/atlas_lightning_anim_full.webp",
+      "width": 1024,
+      "height": 384,
+      "frame_count": 40,
+      "decoded_rgba_bytes": 1572864,
+      "decoded_rgba_mib": 1.5,
+      "png_bytes": 308968,
+      "webp_bytes": 157970,
+      "png_sha256": "32484a22fa61f4fde51f681a6a0116a4f63ca40237cf79921a867dcb0883833e",
+      "webp_sha256": "bafebd311ee565963cf0adbce6882cd63eca0cf73a96aef6c1ee01a8e935519b",
+      "vram_savings_vs_tl0428_pct": 50.0
+    },
+    "eco": {
+      "png": "atlases/eco/atlas_lightning_anim_eco.png",
+      "webp": "atlases/eco/atlas_lightning_anim_eco.webp",
+      "width": 512,
+      "height": 256,
+      "frame_count": 20,
+      "decoded_rgba_bytes": 524288,
+      "decoded_rgba_mib": 0.5,
+      "png_bytes": 117509,
+      "webp_bytes": 57686,
+      "png_sha256": "3823c62fd4a0503d79214284a0e338f432c87d0285435c3b7e511e96091e8b98",
+      "webp_sha256": "3eeb86f0b789cb053ea7609d3bf7201ba36e265a3c496696814f5de1b95543f9",
+      "vram_savings_vs_full_pct": 66.7,
+      "vram_savings_vs_tl0428_pct": 50.0,
+      "eco_omitted_decor": [
+        "seq_spark_droplets",
+        "seq_wet_ripples",
+        "light_halo_standard",
+        "surface_dry_wet_seam"
+      ],
+      "eco_preserved_critical": [
+        "wet_surface_contrast_and_dry_edge_clip",
+        "sequential_bfs_segment_propagation_6f",
+        "radial_wet_pool_wave_6f",
+        "live_strike_ignition_2f_suppressed_on_restore",
+        "real_enemy_hit_node_2f",
+        "clean_decay_and_steam_return_to_calm"
+      ]
+    }
+  },
+  "sequences": {
+    "full": {
+      "seq_arc_segment_prop": {
+        "frames": [
+          "seq_arc_segment_prop_f0",
+          "seq_arc_segment_prop_f1",
+          "seq_arc_segment_prop_f2",
+          "seq_arc_segment_prop_f3",
+          "seq_arc_segment_prop_f4",
+          "seq_arc_segment_prop_f5",
+          "seq_arc_segment_prop_f6",
+          "seq_arc_segment_prop_f7"
+        ],
+        "phase_map": [
+          "0.00-0.08",
+          "0.08-0.16",
+          "0.16-0.24",
+          "0.24-0.30",
+          "0.30-0.34",
+          "0.34-0.38",
+          "0.38-0.42",
+          "0.42-0.45"
+        ],
+        "loop": false
+      },
+      "seq_wet_pool_wave": {
+        "frames": [
+          "seq_wet_pool_wave_f0",
+          "seq_wet_pool_wave_f1",
+          "seq_wet_pool_wave_f2",
+          "seq_wet_pool_wave_f3",
+          "seq_wet_pool_wave_f4",
+          "seq_wet_pool_wave_f5",
+          "seq_wet_pool_wave_f6",
+          "seq_wet_pool_wave_f7"
+        ],
+        "phase_map": [
+          "0.00-0.06",
+          "0.06-0.14",
+          "0.14-0.22",
+          "0.22-0.28",
+          "0.28-0.32",
+          "0.32-0.37",
+          "0.37-0.41",
+          "0.41-0.45"
+        ],
+        "loop": false
+      },
+      "seq_strike_ignition": {
+        "frames": [
+          "seq_strike_ignition_f0",
+          "seq_strike_ignition_f1",
+          "seq_strike_ignition_f2",
+          "seq_strike_ignition_f3"
+        ],
+        "dur_sec": 0.28,
+        "live_only": true,
+        "loop": false
+      },
+      "seq_node_discharge": {
+        "frames": [
+          "seq_node_discharge_f0",
+          "seq_node_discharge_f1",
+          "seq_node_discharge_f2",
+          "seq_node_discharge_f3"
+        ],
+        "dur_sec": 0.35,
+        "live_only": true,
+        "enemy_only_in_v4": true,
+        "loop": false
+      },
+      "seq_decay_steam": {
+        "frames": [
+          "seq_decay_steam_f0",
+          "seq_decay_steam_f1",
+          "seq_decay_steam_f2",
+          "seq_decay_steam_f3"
+        ],
+        "dur_sec": 0.2,
+        "loop": false
+      },
+      "seq_spark_droplets": {
+        "frames": [
+          "seq_spark_droplets_f0",
+          "seq_spark_droplets_f1",
+          "seq_spark_droplets_f2",
+          "seq_spark_droplets_f3"
+        ],
+        "dur_sec": 0.26,
+        "live_only": true,
+        "full_only": true,
+        "loop": false
+      },
+      "seq_wet_ripples": {
+        "frames": [
+          "seq_wet_ripples_f0",
+          "seq_wet_ripples_f1",
+          "seq_wet_ripples_f2",
+          "seq_wet_ripples_f3"
+        ],
+        "fps": 6,
+        "full_only": true,
+        "loop": true
+      }
+    },
+    "eco": {
+      "seq_arc_segment_prop": {
+        "frames": [
+          "seq_arc_segment_prop_f0",
+          "seq_arc_segment_prop_f1",
+          "seq_arc_segment_prop_f2",
+          "seq_arc_segment_prop_f4",
+          "seq_arc_segment_prop_f5",
+          "seq_arc_segment_prop_f6"
+        ],
+        "loop": false
+      },
+      "seq_wet_pool_wave": {
+        "frames": [
+          "seq_wet_pool_wave_f0",
+          "seq_wet_pool_wave_f1",
+          "seq_wet_pool_wave_f2",
+          "seq_wet_pool_wave_f5",
+          "seq_wet_pool_wave_f6",
+          "seq_wet_pool_wave_f7"
+        ],
+        "loop": false
+      },
+      "seq_strike_ignition": {
+        "frames": [
+          "seq_strike_ignition_f1",
+          "seq_strike_ignition_f2"
+        ],
+        "dur_sec": 0.26,
+        "live_only": true,
+        "loop": false
+      },
+      "seq_node_discharge": {
+        "frames": [
+          "seq_node_discharge_f1",
+          "seq_node_discharge_f3"
+        ],
+        "dur_sec": 0.32,
+        "live_only": true,
+        "enemy_only_in_v4": true,
+        "loop": false
+      },
+      "seq_decay_steam": {
+        "frames": [
+          "seq_decay_steam_f1",
+          "seq_decay_steam_f2"
+        ],
+        "dur_sec": 0.18,
+        "loop": false
+      }
+    }
+  },
+  "frames": {
+    "full": {
+      "seq_wet_pool_wave_f0": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 96,
+        "pivot_norm": [
+          0.5,
+          0.52
+        ],
+        "blend": "screen",
+        "layer": "L1_surface_chain",
+        "live_only": false
+      },
+      "seq_wet_pool_wave_f1": {
+        "x": 128,
+        "y": 0,
+        "w": 128,
+        "h": 96,
+        "pivot_norm": [
+          0.5,
+          0.52
+        ],
+        "blend": "screen",
+        "layer": "L1_surface_chain",
+        "live_only": false
+      },
+      "seq_wet_pool_wave_f2": {
+        "x": 256,
+        "y": 0,
+        "w": 128,
+        "h": 96,
+        "pivot_norm": [
+          0.5,
+          0.52
+        ],
+        "blend": "screen",
+        "layer": "L1_surface_chain",
+        "live_only": false
+      },
+      "seq_wet_pool_wave_f3": {
+        "x": 384,
+        "y": 0,
+        "w": 128,
+        "h": 96,
+        "pivot_norm": [
+          0.5,
+          0.52
+        ],
+        "blend": "screen",
+        "layer": "L1_surface_chain",
+        "live_only": false
+      },
+      "seq_wet_pool_wave_f4": {
+        "x": 512,
+        "y": 0,
+        "w": 128,
+        "h": 96,
+        "pivot_norm": [
+          0.5,
+          0.52
+        ],
+        "blend": "screen",
+        "layer": "L1_surface_chain",
+        "live_only": false
+      },
+      "seq_wet_pool_wave_f5": {
+        "x": 640,
+        "y": 0,
+        "w": 128,
+        "h": 96,
+        "pivot_norm": [
+          0.5,
+          0.52
+        ],
+        "blend": "source-over",
+        "layer": "L1_surface_chain",
+        "live_only": false
+      },
+      "seq_wet_pool_wave_f6": {
+        "x": 768,
+        "y": 0,
+        "w": 128,
+        "h": 96,
+        "pivot_norm": [
+          0.5,
+          0.52
+        ],
+        "blend": "source-over",
+        "layer": "L1_surface_chain",
+        "live_only": false
+      },
+      "seq_wet_pool_wave_f7": {
+        "x": 896,
+        "y": 0,
+        "w": 128,
+        "h": 96,
+        "pivot_norm": [
+          0.5,
+          0.52
+        ],
+        "blend": "source-over",
+        "layer": "L1_surface_chain",
+        "live_only": false
+      },
+      "seq_arc_segment_prop_f0": {
+        "x": 0,
+        "y": 96,
+        "w": 128,
+        "h": 64,
+        "pivot_norm": [
+          0.5,
+          0.5
+        ],
+        "blend": "screen",
+        "layer": "L1_surface_chain",
+        "live_only": false
+      },
+      "seq_arc_segment_prop_f1": {
+        "x": 128,
+        "y": 96,
+        "w": 128,
+        "h": 64,
+        "pivot_norm": [
+          0.5,
+          0.5
+        ],
+        "blend": "screen",
+        "layer": "L1_surface_chain",
+        "live_only": false
+      },
+      "seq_arc_segment_prop_f2": {
+        "x": 256,
+        "y": 96,
+        "w": 128,
+        "h": 64,
+        "pivot_norm": [
+          0.5,
+          0.5
+        ],
+        "blend": "screen",
+        "layer": "L1_surface_chain",
+        "live_only": false
+      },
+      "seq_arc_segment_prop_f3": {
+        "x": 384,
+        "y": 96,
+        "w": 128,
+        "h": 64,
+        "pivot_norm": [
+          0.5,
+          0.5
+        ],
+        "blend": "screen",
+        "layer": "L1_surface_chain",
+        "live_only": false
+      },
+      "seq_arc_segment_prop_f4": {
+        "x": 512,
+        "y": 96,
+        "w": 128,
+        "h": 64,
+        "pivot_norm": [
+          0.5,
+          0.5
+        ],
+        "blend": "screen",
+        "layer": "L1_surface_chain",
+        "live_only": false
+      },
+      "seq_arc_segment_prop_f5": {
+        "x": 640,
+        "y": 96,
+        "w": 128,
+        "h": 64,
+        "pivot_norm": [
+          0.5,
+          0.5
+        ],
+        "blend": "screen",
+        "layer": "L1_surface_chain",
+        "live_only": false
+      },
+      "seq_arc_segment_prop_f6": {
+        "x": 768,
+        "y": 96,
+        "w": 128,
+        "h": 64,
+        "pivot_norm": [
+          0.5,
+          0.5
+        ],
+        "blend": "screen",
+        "layer": "L1_surface_chain",
+        "live_only": false
+      },
+      "seq_arc_segment_prop_f7": {
+        "x": 896,
+        "y": 96,
+        "w": 128,
+        "h": 64,
+        "pivot_norm": [
+          0.5,
+          0.5
+        ],
+        "blend": "screen",
+        "layer": "L1_surface_chain",
+        "live_only": false
+      },
+      "seq_strike_ignition_f0": {
+        "x": 0,
+        "y": 160,
+        "w": 128,
+        "h": 128,
+        "pivot_norm": [
+          0.5,
+          0.67
+        ],
+        "blend": "source-over+post_night_screen",
+        "layer": "L5_strike_live_only",
+        "live_only": true
+      },
+      "seq_strike_ignition_f1": {
+        "x": 128,
+        "y": 160,
+        "w": 128,
+        "h": 128,
+        "pivot_norm": [
+          0.5,
+          0.67
+        ],
+        "blend": "source-over+post_night_screen",
+        "layer": "L5_strike_live_only",
+        "live_only": true
+      },
+      "seq_strike_ignition_f2": {
+        "x": 256,
+        "y": 160,
+        "w": 128,
+        "h": 128,
+        "pivot_norm": [
+          0.5,
+          0.67
+        ],
+        "blend": "source-over+post_night_screen",
+        "layer": "L5_strike_live_only",
+        "live_only": true
+      },
+      "seq_strike_ignition_f3": {
+        "x": 384,
+        "y": 160,
+        "w": 128,
+        "h": 128,
+        "pivot_norm": [
+          0.5,
+          0.67
+        ],
+        "blend": "source-over+post_night_screen",
+        "layer": "L5_strike_live_only",
+        "live_only": true
+      },
+      "seq_node_discharge_f0": {
+        "x": 512,
+        "y": 160,
+        "w": 64,
+        "h": 64,
+        "pivot_norm": [
+          0.5,
+          0.7
+        ],
+        "blend": "source-over+post_night_screen",
+        "layer": "L3_L5_hit_node",
+        "live_only": true
+      },
+      "seq_node_discharge_f1": {
+        "x": 576,
+        "y": 160,
+        "w": 64,
+        "h": 64,
+        "pivot_norm": [
+          0.5,
+          0.7
+        ],
+        "blend": "source-over+post_night_screen",
+        "layer": "L3_L5_hit_node",
+        "live_only": true
+      },
+      "seq_node_discharge_f2": {
+        "x": 640,
+        "y": 160,
+        "w": 64,
+        "h": 64,
+        "pivot_norm": [
+          0.5,
+          0.7
+        ],
+        "blend": "source-over+post_night_screen",
+        "layer": "L3_L5_hit_node",
+        "live_only": true
+      },
+      "seq_node_discharge_f3": {
+        "x": 704,
+        "y": 160,
+        "w": 64,
+        "h": 64,
+        "pivot_norm": [
+          0.5,
+          0.7
+        ],
+        "blend": "source-over+post_night_screen",
+        "layer": "L3_L5_hit_node",
+        "live_only": true
+      },
+      "seq_decay_steam_f0": {
+        "x": 768,
+        "y": 160,
+        "w": 64,
+        "h": 64,
+        "pivot_norm": [
+          0.5,
+          0.8
+        ],
+        "blend": "source-over",
+        "layer": "L5_decay_steam",
+        "live_only": false
+      },
+      "seq_decay_steam_f1": {
+        "x": 832,
+        "y": 160,
+        "w": 64,
+        "h": 64,
+        "pivot_norm": [
+          0.5,
+          0.8
+        ],
+        "blend": "source-over",
+        "layer": "L5_decay_steam",
+        "live_only": false
+      },
+      "seq_decay_steam_f2": {
+        "x": 896,
+        "y": 160,
+        "w": 64,
+        "h": 64,
+        "pivot_norm": [
+          0.5,
+          0.8
+        ],
+        "blend": "source-over",
+        "layer": "L5_decay_steam",
+        "live_only": false
+      },
+      "seq_decay_steam_f3": {
+        "x": 960,
+        "y": 160,
+        "w": 64,
+        "h": 64,
+        "pivot_norm": [
+          0.5,
+          0.8
+        ],
+        "blend": "source-over",
+        "layer": "L5_decay_steam",
+        "live_only": false
+      },
+      "seq_spark_droplets_f0": {
+        "x": 512,
+        "y": 224,
+        "w": 64,
+        "h": 64,
+        "pivot_norm": [
+          0.5,
+          0.74
+        ],
+        "blend": "source-over",
+        "layer": "L5_reaction_full",
+        "live_only": true
+      },
+      "seq_spark_droplets_f1": {
+        "x": 576,
+        "y": 224,
+        "w": 64,
+        "h": 64,
+        "pivot_norm": [
+          0.5,
+          0.74
+        ],
+        "blend": "source-over",
+        "layer": "L5_reaction_full",
+        "live_only": true
+      },
+      "seq_spark_droplets_f2": {
+        "x": 640,
+        "y": 224,
+        "w": 64,
+        "h": 64,
+        "pivot_norm": [
+          0.5,
+          0.74
+        ],
+        "blend": "source-over",
+        "layer": "L5_reaction_full",
+        "live_only": true
+      },
+      "seq_spark_droplets_f3": {
+        "x": 704,
+        "y": 224,
+        "w": 64,
+        "h": 64,
+        "pivot_norm": [
+          0.5,
+          0.74
+        ],
+        "blend": "source-over",
+        "layer": "L5_reaction_full",
+        "live_only": true
+      },
+      "seq_wet_ripples_f0": {
+        "x": 768,
+        "y": 224,
+        "w": 64,
+        "h": 64,
+        "pivot_norm": [
+          0.5,
+          0.54
+        ],
+        "blend": "screen",
+        "layer": "L1_wet_detail_full",
+        "live_only": false
+      },
+      "seq_wet_ripples_f1": {
+        "x": 832,
+        "y": 224,
+        "w": 64,
+        "h": 64,
+        "pivot_norm": [
+          0.5,
+          0.54
+        ],
+        "blend": "screen",
+        "layer": "L1_wet_detail_full",
+        "live_only": false
+      },
+      "seq_wet_ripples_f2": {
+        "x": 896,
+        "y": 224,
+        "w": 64,
+        "h": 64,
+        "pivot_norm": [
+          0.5,
+          0.54
+        ],
+        "blend": "screen",
+        "layer": "L1_wet_detail_full",
+        "live_only": false
+      },
+      "seq_wet_ripples_f3": {
+        "x": 960,
+        "y": 224,
+        "w": 64,
+        "h": 64,
+        "pivot_norm": [
+          0.5,
+          0.54
+        ],
+        "blend": "screen",
+        "layer": "L1_wet_detail_full",
+        "live_only": false
+      },
+      "surface_wet_pool": {
+        "x": 0,
+        "y": 288,
+        "w": 128,
+        "h": 96,
+        "pivot_norm": [
+          0.5,
+          0.52
+        ],
+        "blend": "source-over",
+        "layer": "L1_wet_surface",
+        "live_only": false
+      },
+      "surface_wet_trail": {
+        "x": 128,
+        "y": 288,
+        "w": 128,
+        "h": 64,
+        "pivot_norm": [
+          0.5,
+          0.5
+        ],
+        "blend": "source-over",
+        "layer": "L1_wet_surface",
+        "live_only": false
+      },
+      "surface_dry_wet_seam": {
+        "x": 256,
+        "y": 288,
+        "w": 128,
+        "h": 80,
+        "pivot_norm": [
+          0.5,
+          0.5
+        ],
+        "blend": "source-over",
+        "layer": "L1_wet_surface",
+        "live_only": false
+      },
+      "light_halo_standard": {
+        "x": 384,
+        "y": 288,
+        "w": 64,
+        "h": 64,
+        "pivot_norm": [
+          0.5,
+          0.5
+        ],
+        "blend": "screen_light_mask",
+        "layer": "L6_local_light_full",
+        "live_only": false
+      }
+    },
+    "eco": {
+      "seq_wet_pool_wave_f0": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 72,
+        "pivot_norm": [
+          0.5,
+          0.52
+        ],
+        "blend": "screen",
+        "layer": "L1_surface_chain",
+        "live_only": false
+      },
+      "seq_wet_pool_wave_f2": {
+        "x": 96,
+        "y": 0,
+        "w": 96,
+        "h": 72,
+        "pivot_norm": [
+          0.5,
+          0.52
+        ],
+        "blend": "screen",
+        "layer": "L1_surface_chain",
+        "live_only": false
+      },
+      "seq_wet_pool_wave_f5": {
+        "x": 192,
+        "y": 0,
+        "w": 96,
+        "h": 72,
+        "pivot_norm": [
+          0.5,
+          0.52
+        ],
+        "blend": "source-over",
+        "layer": "L1_surface_chain",
+        "live_only": false
+      },
+      "seq_wet_pool_wave_f7": {
+        "x": 288,
+        "y": 0,
+        "w": 96,
+        "h": 72,
+        "pivot_norm": [
+          0.5,
+          0.52
+        ],
+        "blend": "source-over",
+        "layer": "L1_surface_chain",
+        "live_only": false
+      },
+      "seq_wet_pool_wave_f1": {
+        "x": 192,
+        "y": 176,
+        "w": 96,
+        "h": 72,
+        "pivot_norm": [
+          0.5,
+          0.52
+        ],
+        "blend": "screen",
+        "layer": "L1_surface_chain",
+        "live_only": false
+      },
+      "seq_wet_pool_wave_f6": {
+        "x": 288,
+        "y": 176,
+        "w": 96,
+        "h": 72,
+        "pivot_norm": [
+          0.5,
+          0.52
+        ],
+        "blend": "source-over",
+        "layer": "L1_surface_chain",
+        "live_only": false
+      },
+      "seq_arc_segment_prop_f0": {
+        "x": 0,
+        "y": 72,
+        "w": 96,
+        "h": 48,
+        "pivot_norm": [
+          0.5,
+          0.5
+        ],
+        "blend": "screen",
+        "layer": "L1_surface_chain",
+        "live_only": false
+      },
+      "seq_arc_segment_prop_f2": {
+        "x": 96,
+        "y": 72,
+        "w": 96,
+        "h": 48,
+        "pivot_norm": [
+          0.5,
+          0.5
+        ],
+        "blend": "screen",
+        "layer": "L1_surface_chain",
+        "live_only": false
+      },
+      "seq_arc_segment_prop_f4": {
+        "x": 192,
+        "y": 72,
+        "w": 96,
+        "h": 48,
+        "pivot_norm": [
+          0.5,
+          0.5
+        ],
+        "blend": "screen",
+        "layer": "L1_surface_chain",
+        "live_only": false
+      },
+      "seq_arc_segment_prop_f6": {
+        "x": 288,
+        "y": 72,
+        "w": 96,
+        "h": 48,
+        "pivot_norm": [
+          0.5,
+          0.5
+        ],
+        "blend": "screen",
+        "layer": "L1_surface_chain",
+        "live_only": false
+      },
+      "seq_arc_segment_prop_f1": {
+        "x": 192,
+        "y": 128,
+        "w": 96,
+        "h": 48,
+        "pivot_norm": [
+          0.5,
+          0.5
+        ],
+        "blend": "screen",
+        "layer": "L1_surface_chain",
+        "live_only": false
+      },
+      "seq_arc_segment_prop_f5": {
+        "x": 288,
+        "y": 128,
+        "w": 96,
+        "h": 48,
+        "pivot_norm": [
+          0.5,
+          0.5
+        ],
+        "blend": "screen",
+        "layer": "L1_surface_chain",
+        "live_only": false
+      },
+      "seq_strike_ignition_f1": {
+        "x": 0,
+        "y": 128,
+        "w": 96,
+        "h": 96,
+        "pivot_norm": [
+          0.5,
+          0.67
+        ],
+        "blend": "source-over+post_night_screen",
+        "layer": "L5_strike_live_only",
+        "live_only": true
+      },
+      "seq_strike_ignition_f2": {
+        "x": 96,
+        "y": 128,
+        "w": 96,
+        "h": 96,
+        "pivot_norm": [
+          0.5,
+          0.67
+        ],
+        "blend": "source-over+post_night_screen",
+        "layer": "L5_strike_live_only",
+        "live_only": true
+      },
+      "seq_node_discharge_f1": {
+        "x": 384,
+        "y": 0,
+        "w": 64,
+        "h": 64,
+        "pivot_norm": [
+          0.5,
+          0.7
+        ],
+        "blend": "source-over+post_night_screen",
+        "layer": "L3_L5_hit_node",
+        "live_only": true
+      },
+      "seq_node_discharge_f3": {
+        "x": 448,
+        "y": 0,
+        "w": 64,
+        "h": 64,
+        "pivot_norm": [
+          0.5,
+          0.7
+        ],
+        "blend": "source-over+post_night_screen",
+        "layer": "L3_L5_hit_node",
+        "live_only": true
+      },
+      "seq_decay_steam_f1": {
+        "x": 384,
+        "y": 64,
+        "w": 64,
+        "h": 64,
+        "pivot_norm": [
+          0.5,
+          0.8
+        ],
+        "blend": "source-over",
+        "layer": "L5_decay_steam",
+        "live_only": false
+      },
+      "seq_decay_steam_f2": {
+        "x": 448,
+        "y": 64,
+        "w": 64,
+        "h": 64,
+        "pivot_norm": [
+          0.5,
+          0.8
+        ],
+        "blend": "source-over",
+        "layer": "L5_decay_steam",
+        "live_only": false
+      },
+      "surface_wet_pool": {
+        "x": 384,
+        "y": 128,
+        "w": 96,
+        "h": 72,
+        "pivot_norm": [
+          0.5,
+          0.52
+        ],
+        "blend": "source-over",
+        "layer": "L1_wet_surface",
+        "live_only": false
+      },
+      "surface_wet_trail": {
+        "x": 384,
+        "y": 200,
+        "w": 96,
+        "h": 48,
+        "pivot_norm": [
+          0.5,
+          0.5
+        ],
+        "blend": "source-over",
+        "layer": "L1_wet_surface",
+        "live_only": false
+      }
+    }
+  }
+}
